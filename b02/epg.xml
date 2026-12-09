@@ -3,28 +3,9 @@
 <display-name>M6</display-name>
 <icon src="https://www.programme-tv.net/imgre/fit/~2~channel~46c2dbade9ac9fed.png/480x480/quality/100/m6.png"/>
 </channel>
-<programme start="20261208124500 +0100" stop="20261208133500 +0100" channel="M6test">
-    <title lang="fr">Le 12.45</title>
-    <desc lang="fr">Retrouvez toute l'actualité de la mi-journée.</desc>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/8/6/15743682.jpg"/>
-    <episode-num system="xmltv_ns">0.341.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261208133500 +0100" stop="20261208134000 +0100" channel="M6test">
-    <title lang="fr">Scènes de ménages</title>
-    <desc lang="fr">Votre couple vous désole ? Vous vous lamentez de vivre seul ? Scènes de Ménages va vous aider à relativiser !</desc>
-    <category lang="fr">Série humoristique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/1/9/15186917.jpg"/>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261208134000 +0100" stop="20261208145000 +0100" channel="M6test">
+<programme start="20261209134000 +0100" stop="20261209145000 +0100" channel="M6test">
     <title lang="fr">Un jour, un doc</title>
-    <sub-title lang="fr">Saucisses et illuminations : Montbéliard, le Noël qui fait sensation</sub-title>
+    <sub-title lang="fr">Bienvenue chez les illuminés de Noël</sub-title>
     <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc \" propose tous les après-midis une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Chaque jour, découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
     <category lang="fr">Magazine de société</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/5/15227574.jpg"/>
@@ -32,7 +13,17 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261208145000 +0100" stop="20261208155000 +0100" channel="M6test">
+<programme start="20261209145000 +0100" stop="20261209155000 +0100" channel="M6test">
+    <title lang="fr">Un jour, un doc</title>
+    <sub-title lang="fr">Reconditionné, occasion : bonnes affaires ou fausses promesses ?</sub-title>
+    <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc \" propose tous les après-midis une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Chaque jour, découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
+    <category lang="fr">Magazine de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/5/15227574.jpg"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261209155000 +0100" stop="20261209165000 +0100" channel="M6test">
     <title lang="fr">Un jour, un doc</title>
     <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc \" propose tous les après-midis une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Chaque jour, découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
     <category lang="fr">Magazine de société</category>
@@ -41,46 +32,34 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261208155000 +0100" stop="20261208165000 +0100" channel="M6test">
+<programme start="20261209165000 +0100" stop="20261209172500 +0100" channel="M6test">
     <title lang="fr">Un jour, un doc</title>
-    <sub-title lang="fr">Action, Gifi, Lidl : l'étonnant business des chasseurs de bonnes affaires</sub-title>
     <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc \" propose tous les après-midis une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Chaque jour, découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
     <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/5/15227574.jpg"/>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/8/8/15186885.jpg"/>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261208165000 +0100" stop="20261208172500 +0100" channel="M6test">
-    <title lang="fr">Un jour, un doc</title>
-    <sub-title lang="fr">Illuminations de Noël, toujours plus spectaculaires !</sub-title>
-    <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc \" propose tous les après-midis une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Chaque jour, découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/5/15227574.jpg"/>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261208172500 +0100" stop="20261208183500 +0100" channel="M6test">
+<programme start="20261209172500 +0100" stop="20261209183500 +0100" channel="M6test">
     <title lang="fr">La roue de la fortune</title>
     <category lang="fr">Jeu</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/2/4/15227420.jpg"/>
-    <episode-num system="xmltv_ns">1.81.</episode-num>
+    <episode-num system="xmltv_ns">1.82.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261208183500 +0100" stop="20261208194000 +0100" channel="M6test">
+<programme start="20261209183500 +0100" stop="20261209194000 +0100" channel="M6test">
     <title lang="fr">Tous en cuisine, menus de fêtes avec Cyril Lignac</title>
     <desc lang="fr">Cette année encore, la magie des fêtes s'invite chez vous ! Le rendez-vous culinaire incontournable des Français, \" Tous en cuisine \", fait son retour pour une saison \" Menus de fêtes \" exceptionnelle. Entre recettes généreuses, découvertes de nos terroirs et traditions festives, préparez-vous à vivre un mois de décembre inoubliable avec un trio inédit : Cyril Lignac, Jérôme Anthony et une nouvelle recrue, François-Régis Gaudry !</desc>
     <category lang="fr">Magazine de services</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/1/16477139.jpg"/>
-    <episode-num system="xmltv_ns">7.6.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261208194000 +0100" stop="20261208194500 +0100" channel="M6test">
+<programme start="20261209194000 +0100" stop="20261209194500 +0100" channel="M6test">
     <title lang="fr">Météo</title>
     <category lang="fr">Météo</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/3/3/15943336.jpg"/>
@@ -88,17 +67,17 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261208194500 +0100" stop="20261208204000 +0100" channel="M6test">
+<programme start="20261209194500 +0100" stop="20261209204000 +0100" channel="M6test">
     <title lang="fr">Le 19.45</title>
     <desc lang="fr">Le journal de M6.</desc>
     <category lang="fr">Journal</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/0/9/15186902.jpg"/>
-    <episode-num system="xmltv_ns">0.341.</episode-num>
+    <episode-num system="xmltv_ns">0.342.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261208204000 +0100" stop="20261208211000 +0100" channel="M6test">
+<programme start="20261209204000 +0100" stop="20261209211000 +0100" channel="M6test">
     <title lang="fr">Scènes de ménages</title>
     <desc lang="fr">Les couples bousculent leurs vies ! José et Liliane changent de cadre, Emma part vivre à Dallas, et Léo et Leslie sillonnent la France en van. Raymond retrouve son fils Franck, Alice et Sofiane engagent Guilain, tandis que Camille et Philippe adoptent Noam. Tous voient leur quotidien bouleversé.</desc>
     <category lang="fr">Série humoristique</category>
@@ -108,60 +87,59 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261208211000 +0100" stop="20261208221000 +0100" channel="M6test">
-    <title lang="fr">Patron incognito</title>
-    <sub-title lang="fr">Benoît Cortot, directeur général délégué d'Ewigo</sub-title>
-    <desc lang="fr">Ewigo se positionne sur le marché de l'occasion automobile. Elle propose de faire l'intermédiaire entre acheteurs et vendeurs. Benoît Cortot, le directeur, se lance dans l'expérience "Patron incognito" avec un double objectif : identifier ce qui fonctionne et aider les agences en difficulté à s'améliorer.</desc>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/5/15833511.jpg"/>
-    <episode-num system="xmltv_ns">11.0.</episode-num>
+<programme start="20261209211000 +0100" stop="20261209221000 +0100" channel="M6test">
+    <title lang="fr">La France a un incroyable talent</title>
+    <sub-title lang="fr">3e quart de finale</sub-title>
+    <desc lang="fr">Pour les dix derniers candidats de la saison, ce quart de finale est celui de la dernière chance. Danse, magie, chant, humour, performances visuelles : dix univers et dix disciplines qui n'ont rien à voir les unes avec les autres. Pour départager les talents, le jury peut compter sur une invitée spéciale, Jenifer, qui dispose de son propre Golden Buzzer.</desc>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/4/1/15916142.jpg"/>
+    <episode-num system="xmltv_ns">20.9.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261208221000 +0100" stop="20261208230500 +0100" channel="M6test">
-    <title lang="fr">Patron incognito</title>
-    <sub-title lang="fr">Benoît Cortot, directeur général délégué d'Ewigo</sub-title>
-    <desc lang="fr">En se faisant passer pour un potentiel franchisé sous le nom de Michael, Benoît Cortot, le PDG d'Ewigo, découvre les différentes réalités de ses agences. Il voit de façon pragmatique ce qui fonctionne bien, mais aussi les sujets qui peuvent être améliorés, en collaboration avec ses salariés.</desc>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/5/15833511.jpg"/>
-    <episode-num system="xmltv_ns">11.0.</episode-num>
+<programme start="20261209221000 +0100" stop="20261209232500 +0100" channel="M6test">
+    <title lang="fr">La France a un incroyable talent</title>
+    <sub-title lang="fr">3e quart de finale</sub-title>
+    <desc lang="fr">C'est le dernier round pour décrocher son billet en demi-finale. Les dix derniers candidats ont une seule soirée pour convaincre et marquer les esprits. Artiste aux multiples facettes, Jenifer rejoint le jury. Avec son propre Golden Buzzer, elle pourrait bien changer le cours de l'émission. Qui seront les quatre derniers candidats qualifiés ? Quel talent fera craquer Jenifer ? Et qui sera sauvé in extremis par le public ?</desc>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/4/1/15916142.jpg"/>
+    <episode-num system="xmltv_ns">20.9.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261208230500 +0100" stop="20261209000500 +0100" channel="M6test">
-    <title lang="fr">Patron incognito</title>
-    <sub-title lang="fr">Thibaut Bayart, président de Chronodrive</sub-title>
-    <desc lang="fr">Fondée en 2004, Chronodrive, la société pionnière du drive en France, fête ses 20 ans. L'entreprise issue du domaine de la grande distribution a connu une ascension fulgurante durant le Covid. Avant d'être nommé à la direction, Thibaut Bayart, qui va vivre l'expérience de "Patron incognito", n'a pas hésité à venir prêter main-forte bénévolement aux équipes du magasin près de chez lui.</desc>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/4/15840419.jpg"/>
+<programme start="20261209232500 +0100" stop="20261210002500 +0100" channel="M6test">
+    <title lang="fr">La France a un incroyable talent, ça continue</title>
+    <desc lang="fr">Juju Fitcats propose une nouvelle plongée dans les coulisses de "La France a un incroyable talent". Remis de leurs émotions, les candidats du jour lui confient leurs impressions ou leurs petits secrets. Juju Fitcats échange aussi avec les membres du jury. C'est également l'occasion de revoir d'anciens candidats qui racontent leur parcours dans l'émission et la suite de leurs aventures artistiques.</desc>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/2/9/16059928.jpg"/>
+    <episode-num system="xmltv_ns">20.9.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261209000500 +0100" stop="20261209010500 +0100" channel="M6test">
-    <title lang="fr">Patron incognito</title>
-    <sub-title lang="fr">Thibaut Bayart, président de Chronodrive</sub-title>
-    <desc lang="fr">Thibaut Bayart, président de Chronodrive, met tout en oeuvre pour que la qualité de service soit au rendez-vous pour les clients, sans oublier le bien-être des collaborateurs. Participer à l'expérience "Patron incognito" est une véritable opportunité pour lui de redécouvrir le coeur du métier.</desc>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/5/15833511.jpg"/>
+<programme start="20261210002500 +0100" stop="20261210010500 +0100" channel="M6test">
+    <title lang="fr">Les incroyables talents sont éternels</title>
+    <desc lang="fr">Retour sur les meilleurs candidats passés sur la scène de "La France a un incroyable talent", qui ont su séduire le jury et le public grâce à leurs performances.</desc>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/1/15916139.jpg"/>
+    <episode-num system="xmltv_ns">18.9.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261209010500 +0100" stop="20261209025000 +0100" channel="M6test">
-    <title lang="fr">Patron incognito</title>
-    <sub-title lang="fr">Michel Vieira, président de MDA Discount</sub-title>
-    <desc lang="fr">Michel Vieira, PDG de MDA Discount, se glisse dans la peau de Claude Bories et visite trois sites de son entreprise, à Illzach, en banlieue de Mulhouse, dans la zone d'activités de Marcilly d'Azergues, près de Lyon, et sur la Côte d'Azur, à Nice, pour se rendre compte de l'état d'esprit de ses salariés.</desc>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/4/15840419.jpg"/>
-    <episode-num system="xmltv_ns">9.2.</episode-num>
+<programme start="20261210010500 +0100" stop="20261210015500 +0100" channel="M6test">
+    <title lang="fr">Les incroyables talents de la musique</title>
+    <desc lang="fr">Une sélection des meilleurs chanteurs et artistes vocaux passés sur la scène de "La France a un incroyable talent", qui ont su faire vibrer le jury et le public.</desc>
+    <category lang="fr">Emission musicale</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/4/1/15916140.jpg"/>
+    <episode-num system="xmltv_ns">17.9.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261209025000 +0100" stop="20261209060000 +0100" channel="M6test">
+<programme start="20261210015500 +0100" stop="20261210060000 +0100" channel="M6test">
     <title lang="fr">Programmes de la nuit</title>
     <category lang="fr">Programme indéterminé</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/7/15176769.jpg"/>
@@ -169,7 +147,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261209060000 +0100" stop="20261209080500 +0100" channel="M6test">
+<programme start="20261210060000 +0100" stop="20261210080500 +0100" channel="M6test">
     <title lang="fr">Scènes de ménages</title>
     <desc lang="fr">Votre couple vous désole ? Vous vous lamentez de vivre seul ? Scènes de Ménages va vous aider à relativiser !</desc>
     <category lang="fr">Série humoristique</category>
@@ -178,7 +156,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261209080500 +0100" stop="20261209094500 +0100" channel="M6test">
+<programme start="20261210080500 +0100" stop="20261210094500 +0100" channel="M6test">
     <title lang="fr">My boutique Téléshop'</title>
     <desc lang="fr">Marie-Ange Nardi et Charlotte Rosier, entourées d'inventeurs, d'experts et de testeurs, dévoilent une sélection de produits astucieux, originaux et exclusifs.</desc>
     <category lang="fr">Magazine de services</category>
@@ -187,7 +165,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261209094500 +0100" stop="20261209113000 +0100" channel="M6test">
+<programme start="20261210094500 +0100" stop="20261210113000 +0100" channel="M6test">
     <title lang="fr">Ça peut vous arriver</title>
     <desc lang="fr">Julien Courbet va tout tenter pour résoudre vos problèmes mais aussi apporter des infos juridiques et conseils spécifiques. La parole est donnée à toutes les parties pour que toutes les situations litigieuses trouvent un dénouement positif !</desc>
     <category lang="fr">Magazine de services</category>
@@ -196,7 +174,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261209113000 +0100" stop="20261209124000 +0100" channel="M6test">
+<programme start="20261210113000 +0100" stop="20261210124000 +0100" channel="M6test">
     <title lang="fr">Ça peut vous arriver chez vous</title>
     <desc lang="fr">Julien Courbet, entouré d'avocats et d'experts, tente de résoudre vos problèmes mais aussi apporter des infos juridiques et conseils spécifiques. Des envoyés spéciaux sillonnent les régions, recueillent les témoignages et illustrent les cas en images.</desc>
     <category lang="fr">Magazine de services</category>
@@ -205,7 +183,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261209124000 +0100" stop="20261209124500 +0100" channel="M6test">
+<programme start="20261210124000 +0100" stop="20261210124500 +0100" channel="M6test">
     <title lang="fr">Météo</title>
     <category lang="fr">Météo</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/9/15186912.jpg"/>
@@ -213,11 +191,29 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261209124500 +0100" stop="20261209133500 +0100" channel="M6test">
+<programme start="20261210124500 +0100" stop="20261210133500 +0100" channel="M6test">
     <title lang="fr">Le 12.45</title>
     <desc lang="fr">Retrouvez toute l'actualité de la mi-journée.</desc>
     <category lang="fr">Journal</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/9/15186930.jpg"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261210133500 +0100" stop="20261210134000 +0100" channel="M6test">
+    <title lang="fr">Scènes de ménages</title>
+    <desc lang="fr">Votre couple vous désole ? Vous vous lamentez de vivre seul ? Scènes de Ménages va vous aider à relativiser !</desc>
+    <category lang="fr">Série humoristique</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/1/9/15186917.jpg"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261210134000 +0100" stop="20261210145000 +0100" channel="M6test">
+    <title lang="fr">Un jour, un doc</title>
+    <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc \" propose tous les après-midis une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Chaque jour, découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
+    <category lang="fr">Magazine de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/8/8/15186885.jpg"/>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
