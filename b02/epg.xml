@@ -3,44 +3,95 @@
 <display-name>M6</display-name>
 <icon src="https://www.programme-tv.net/imgre/fit/~2~channel~46c2dbade9ac9fed.png/480x480/quality/100/m6.png"/>
 </channel>
-<programme start="20261214155000 +0100" stop="20261214165000 +0100" channel="M6test">
-    <title lang="fr">Un jour, un doc</title>
-    <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc \" propose tous les après-midis une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Chaque jour, découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/8/8/15186885.jpg"/>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
+<programme start="20261215204000 +0100" stop="20261215211000 +0100" channel="M6test">
+    <title lang="fr">Scènes de ménages</title>
+    <desc lang="fr">Tous les couples s’activent pour préparer les fêtes de Noël. Raymond, épaulé par Stella, laisse libre cours à sa vision très personnelle des décorations de Noël. José et Liliane déplorent l’absence de leur fils, tandis qu’Alice et Sofiane mettent tout en œuvre pour gâter clients et employé. Même à Noël, Emma poursuit sa guerre contre son patron, sous le regard médusé de Fabien. Léo, lui, reçoit les étrennes alors qu’il clame haut et fort qu’il n’est pas concierge ! Quant à Philippe, il exige de Camille un cadeau coûteux avec une subtilité toute relative…</desc>
+    <category lang="fr">Série</category>
+    <icon src="https://www.programme.tv/imgre/fit/~2~program~eb1213a618c9f152.jpeg/1280x720/quality/80/scenes-de-menages.avif"/>
+    <star-rating>
+      <value>2/4</value>
+    </star-rating>
   </programme>
-<programme start="20261214165000 +0100" stop="20261214172500 +0100" channel="M6test">
-    <title lang="fr">Un jour, un doc</title>
-    <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc \" propose tous les après-midis une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Chaque jour, découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/8/8/15186885.jpg"/>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
+<programme start="20261215211000 +0100" stop="20261215221000 +0100" channel="M6test">
+    <title lang="fr">Le meilleur pâtissier</title>
+    <desc lang="fr">Pour cette quatrième semaine, Olivier Minne plonge les pâtissiers au coeur du pays du chocolat roi. Le classique revisité de Cyril : incroyable chocolat liégeois. Pour les pâtissiers, l'enjeu est de taille : transformer l'un des plus grands classiques belges composé d'une crème glacée au chocolat surmontée d'une montagne de chantilly en un gâteau digne de la haute pâtisserie. Contre toute attente, Norbert doit passer derrière le plan de travail pour un "Qui peut battre Norbert ?" inédit face aux pâtissiers. Au menu : une création inspirée de la tarte au riz belge, nichée dans une fine coque en chocolat rocher. L'épreuve créative de Roxane : folles créations en trompe-l'oeil. Roxane invite le youtubeur Joyca pour une partie de son jeu "Trouve le gâteau !". Aux pâtissiers de dissimuler leurs trompe-l'oeil dans le décor d'une friterie belge.</desc>
+    <category lang="fr">Autre</category>
+    <icon src="https://www.programme.tv/imgre/fit/~2~program~ffec9fb5dc2c90d9.jpeg/1280x720/quality/80/le-meilleur-patissier.avif"/>
+    <star-rating>
+      <value>2/4</value>
+    </star-rating>
   </programme>
-<programme start="20261214172500 +0100" stop="20261214183500 +0100" channel="M6test">
-    <title lang="fr">La roue de la fortune</title>
+<programme start="20261215221000 +0100" stop="20261215231000 +0100" channel="M6test">
+    <title lang="fr">Le meilleur pâtissier</title>
+    <desc lang="fr">Cap sur la Belgique et son chocolat ! Au programme : des classiques ultra-gourmands, des trompe-l'oeil bluffants et un invité : le youtubeur Joyca. Avec Cyril Lignac, les pâtissiers s'attaquent au chocolat liégeois, l'un des plus grands classiques belges. Pour le défi "Qui peut battre Norbert ?", Cyril et Roxanne ont concocté une recette : une création inspirée de la tarte au riz belge. Enfin, Roxane invite Joyca pour son épreuve créative : de folles créations en trompe-l'oeil. Qui parviendra à berner l'oeil du jury et de Joyca, et qui régalera le jury avec ses créations gourmandes plus vraies que nature ?</desc>
+    <category lang="fr">Autre</category>
+    <icon src="https://www.programme.tv/imgre/fit/~2~program~f7327a14dc12ae34.jpeg/1280x720/quality/80/le-meilleur-patissier.avif"/>
+    <star-rating>
+      <value>2/4</value>
+    </star-rating>
+  </programme>
+<programme start="20261215231000 +0100" stop="20261216002000 +0100" channel="M6test">
+    <title lang="fr">Le meilleur pâtissier : qui réintégrera la tente ?</title>
+    <desc lang="fr">Le pâtissier sortant du jour et le gagnant du précédent face-à-face subliment une des spécialités les plus connues de la Belgique : la gaufre. Mais attention, ils doivent réaliser une création hybride en mariant la gaufre à un grand classique de la pâtisserie. Noémie Honiat est accompagnée d'un des plus grands chefs belges, Yves Mattagne, le spécialiste de la gaufre, qui accepte de dévoiler toutes ses astuces et conseils pour travailler le chocolat. Au programme également, les coulisses de l'émission ainsi que les indiscrétions de la semaine. Qui saura saisir sa dernière chance ? Qui réintégrera la tente ?</desc>
+    <category lang="fr">Autre</category>
+    <icon src="https://www.programme.tv/imgre/fit/~2~program~260d129823c14434.jpeg/1280x720/quality/80/le-meilleur-patissier-qui-reintegrera-la-tente.avif"/>
+  </programme>
+<programme start="20261216010000 +0100" stop="20261216014000 +0100" channel="M6test">
+    <title lang="fr">Le meilleur pâtissier (best of)</title>
+    <sub-title lang="fr">La crème de la crème sous la tente du Meilleur Pâtissier !</sub-title>
+    <desc lang="fr">Avec leurs créations, élaborées à travers des thématiques aussi gourmandes que grandioses, les pâtissiers amateurs ont eu à plusieurs reprises l'occasion de séduire les palais et les yeux de Cyril Lignac et Mercotte, mais aussi des plus grands chefs pâtissiers. Sous la célèbre tente, la crème de la crème est évidemment pâtissière pour les candidats de cet épisode.</desc>
     <category lang="fr">Jeu</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/0/0/16751000.jpg"/>
-    <episode-num system="xmltv_ns">1.85.</episode-num>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/4/4/16447442.jpg"/>
+    <episode-num system="xmltv_ns">13.3.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261214183500 +0100" stop="20261214194000 +0100" channel="M6test">
-    <title lang="fr">Tous en cuisine, menus de fêtes avec Cyril Lignac</title>
-    <desc lang="fr">Cette année encore, la magie des fêtes s'invite chez vous ! Le rendez-vous culinaire incontournable des Français, \" Tous en cuisine \", fait son retour pour une saison \" Menus de fêtes \" exceptionnelle. Entre recettes généreuses, découvertes de nos terroirs et traditions festives, préparez-vous à vivre un mois de décembre inoubliable avec un trio inédit : Cyril Lignac, Jérôme Anthony et une nouvelle recrue, François-Régis Gaudry !</desc>
+<programme start="20261216014000 +0100" stop="20261216060000 +0100" channel="M6test">
+    <title lang="fr">Programmes de la nuit</title>
+    <category lang="fr">Programme indéterminé</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/7/15176769.jpg"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261216060000 +0100" stop="20261216080500 +0100" channel="M6test">
+    <title lang="fr">Scènes de ménages</title>
+    <desc lang="fr">Votre couple vous désole ? Vous vous lamentez de vivre seul ? Scènes de Ménages va vous aider à relativiser !</desc>
+    <category lang="fr">Série humoristique</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/1/9/15186917.jpg"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261216080500 +0100" stop="20261216094500 +0100" channel="M6test">
+    <title lang="fr">My boutique Téléshop'</title>
+    <desc lang="fr">Marie-Ange Nardi et Charlotte Rosier, entourées d'inventeurs, d'experts et de testeurs, dévoilent une sélection de produits astucieux, originaux et exclusifs.</desc>
     <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/6/3/16785361.jpg"/>
-    <episode-num system="xmltv_ns">7.10.</episode-num>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/7/8/15186877.jpg"/>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261214194000 +0100" stop="20261214194500 +0100" channel="M6test">
+<programme start="20261216094500 +0100" stop="20261216113000 +0100" channel="M6test">
+    <title lang="fr">Ça peut vous arriver</title>
+    <desc lang="fr">Julien Courbet va tout tenter pour résoudre vos problèmes mais aussi apporter des infos juridiques et conseils spécifiques. La parole est donnée à toutes les parties pour que toutes les situations litigieuses trouvent un dénouement positif !</desc>
+    <category lang="fr">Magazine de services</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/8/9/16262986.jpg"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261216113000 +0100" stop="20261216124000 +0100" channel="M6test">
+    <title lang="fr">Ça peut vous arriver chez vous</title>
+    <desc lang="fr">Julien Courbet, entouré d'avocats et d'experts, tente de résoudre vos problèmes mais aussi apporter des infos juridiques et conseils spécifiques. Des envoyés spéciaux sillonnent les régions, recueillent les témoignages et illustrent les cas en images.</desc>
+    <category lang="fr">Magazine de services</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/8/9/16262985.jpg"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261216124000 +0100" stop="20261216124500 +0100" channel="M6test">
     <title lang="fr">Météo</title>
     <category lang="fr">Météo</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/9/15186912.jpg"/>
@@ -48,181 +99,115 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261214194500 +0100" stop="20261214204000 +0100" channel="M6test">
+<programme start="20261216124500 +0100" stop="20261216133500 +0100" channel="M6test">
+    <title lang="fr">Le 12.45</title>
+    <desc lang="fr">Retrouvez toute l'actualité de la mi-journée.</desc>
+    <category lang="fr">Journal</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/9/15186930.jpg"/>
+    <episode-num system="xmltv_ns">0.349.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261216133500 +0100" stop="20261216134000 +0100" channel="M6test">
+    <title lang="fr">Scènes de ménages</title>
+    <desc lang="fr">Votre couple vous désole ? Vous vous lamentez de vivre seul ? Scènes de Ménages va vous aider à relativiser !</desc>
+    <category lang="fr">Série humoristique</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/1/9/15186917.jpg"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261216134000 +0100" stop="20261216145000 +0100" channel="M6test">
+    <title lang="fr">Un jour, un doc</title>
+    <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc \" propose tous les après-midis une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Chaque jour, découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
+    <category lang="fr">Magazine de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/8/8/15186885.jpg"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261216145000 +0100" stop="20261216155000 +0100" channel="M6test">
+    <title lang="fr">Un jour, un doc</title>
+    <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc \" propose tous les après-midis une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Chaque jour, découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
+    <category lang="fr">Magazine de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/8/8/15186885.jpg"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261216155000 +0100" stop="20261216162000 +0100" channel="M6test">
+    <title lang="fr">Un jour, un doc</title>
+    <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc \" propose tous les après-midis une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Chaque jour, découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
+    <category lang="fr">Magazine de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/8/8/15186885.jpg"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261216162000 +0100" stop="20261216165000 +0100" channel="M6test">
+    <title lang="fr">Un jour, un doc</title>
+    <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc \" propose tous les après-midis une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Chaque jour, découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
+    <category lang="fr">Magazine de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/8/8/15186885.jpg"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261216165000 +0100" stop="20261216190000 +0100" channel="M6test">
+    <title lang="fr">Football : Coupe intercontinentale de la FIFA | Paris-SG / TBA</title>
+    <desc lang="fr">Vivez la finale de la Coupe Intercontinentale 2026 depuis le stade Ahmad-bin-Ali d'Al-Rayyan. Le Paris Saint-Germain, champion d'Europe et tenant du titre, affrontera le vainqueur de la Challenger Cup.</desc>
+    <category lang="fr">Football</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/6/8/16810864.jpg"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261216190000 +0100" stop="20261216192000 +0100" channel="M6test">
+    <title lang="fr">Football : Coupe intercontinentale de la FIFA | Remise du trophée</title>
+    <desc lang="fr">Suivez la remise du trophée de la Coupe Intercontinentale 2026 à la suite de la finale. Après son sacre en 2025, le Paris Saint-Germain conservera-t-il son titre ?</desc>
+    <category lang="fr">Football</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/6/8/16810864.jpg"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261216192000 +0100" stop="20261216194000 +0100" channel="M6test">
+    <title lang="fr">Coupe Intercontinentale de la FIFA - le Mag</title>
+    <desc lang="fr">Une rétrospective des temps forts de la finale de la Coupe Intercontinentale.</desc>
+    <category lang="fr">Magazine sportif</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/3/7/16806738.jpg"/>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261216194000 +0100" stop="20261216194500 +0100" channel="M6test">
+    <title lang="fr">Météo</title>
+    <category lang="fr">Météo</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/9/15186912.jpg"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261216194500 +0100" stop="20261216204000 +0100" channel="M6test">
     <title lang="fr">Le 19.45</title>
     <desc lang="fr">Le journal de M6.</desc>
     <category lang="fr">Journal</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/0/9/15186902.jpg"/>
-    <episode-num system="xmltv_ns">0.347.</episode-num>
+    <episode-num system="xmltv_ns">0.349.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261214204000 +0100" stop="20261214211000 +0100" channel="M6test">
+<programme start="20261216204000 +0100" stop="20261216211000 +0100" channel="M6test">
     <title lang="fr">Scènes de ménages</title>
     <desc lang="fr">Tous les couples préparent activement un Noël rempli de surprises. Raymond décore, José et Liliane déplorent l'absence de leur fils, tandis qu'Emma défie son patron.</desc>
     <category lang="fr">Série humoristique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/9/2/16799298.jpg"/>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/1/9/15186917.jpg"/>
     <episode-num system="xmltv_ns">17.0.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
-  </programme>
-<programme start="20261214211000 +0100" stop="20261214220500 +0100" channel="M6test">
-    <title lang="fr">L'amour est dans le pré</title>
-    <sub-title lang="fr">Le bilan - partie 3</sub-title>
-    <desc lang="fr">Après plusieurs semaines passées ensemble, les candidat(e)s et les prétendant(e)s ont appris à mieux se connaître. L'expérience leur a permis de se découvrir des points communs et de s'apprivoiser peu à peu. Au fil du temps, des sentiments amoureux sont nés et des couples se sont formés. Il est temps pour eux de revenir sur cette aventure forte en émotions.</desc>
-    <category lang="fr">Téléréalité</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/0/2/15629208.jpg"/>
-    <episode-num system="xmltv_ns">20.0.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261214220500 +0100" stop="20261214224500 +0100" channel="M6test">
-    <title lang="fr">L'amour est dans le pré</title>
-    <sub-title lang="fr">Le bilan - partie 3</sub-title>
-    <desc lang="fr">L'aventure s'est terminée pour les candidats à l'amour. Quelle que soit l'issue de leur parcours, tous ont vécu une expérience enrichissante qu'ils ne sont pas près d'oublier. C'est le moment pour eux de retrouver Karine Le Marchand pour faire le bilan de ces semaines passées et évoquer leurs projets d'avenir.</desc>
-    <category lang="fr">Téléréalité</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/0/2/15629208.jpg"/>
-    <episode-num system="xmltv_ns">20.0.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261214224500 +0100" stop="20261214234500 +0100" channel="M6test">
-    <title lang="fr">Y'a que la vérité qui compte</title>
-    <desc lang="fr">Le duo emblématique Pascal Bataille et Laurent Fontaine offre aux participants un espace rare où la parole se libère. Au programme : histoires vraies, retrouvailles, aveux, secondes chances... Et toujours ce concept inimitable : un rideau, une révélation, une décision. Confrontés à ce que leurs proches n'ont jamais osé leur dire, les invités accepteront-ils de les rejoindre de l'autre côté du rideau ou repartiront-ils chacun de leur côté ?</desc>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/5/8/15192851.jpg"/>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261214234500 +0100" stop="20261215005500 +0100" channel="M6test">
-    <title lang="fr">Y'a que la vérité qui compte</title>
-    <desc lang="fr">Le duo emblématique Pascal Bataille et Laurent Fontaine offre aux participants un espace rare où la parole se libère. Au programme : histoires vraies, retrouvailles, aveux, secondes chances... Et toujours ce concept inimitable : un rideau, une révélation, une décision. Confrontés à ce que leurs proches n'ont jamais osé leur dire, les invités accepteront-ils de les rejoindre de l'autre côté du rideau ou repartiront-ils chacun de leur côté ?</desc>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/9/2/15726295.jpg"/>
-    <episode-num system="xmltv_ns">0.12.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261215005500 +0100" stop="20261215015000 +0100" channel="M6test">
-    <title lang="fr">Y'a que la vérité qui compte</title>
-    <desc lang="fr">Le duo emblématique Pascal Bataille et Laurent Fontaine offre aux participants un espace rare où la parole se libère. Au programme : histoires vraies, retrouvailles, aveux, secondes chances... Et toujours ce concept inimitable : un rideau, une révélation, une décision. Confrontés à ce que leurs proches n'ont jamais osé leur dire, les invités accepteront-ils de les rejoindre de l'autre côté du rideau ou repartiront-ils chacun de leur côté ?</desc>
-    <credits>
-      <guest>Pascal Bataille</guest>
-      <guest>Laurent Fontaine</guest>
-    </credits>
-    <category lang="fr">Autre</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~d776e9f32c98336f.jpeg/640x360/quality/80/y-a-que-la-verite-qui-compte.jpg"/>
-    <subtitles type="teletext"/>
-  </programme>
-<programme start="20261215015000 +0100" stop="20261215060000 +0100" channel="M6test">
-    <title lang="fr">Programmes de la nuit</title>
-    <desc lang="fr">A suivre, des rediffusions des émissions de la chaîne, ainsi que des documentaires et autres reportages destinés à divertir les couche-tard comme les lève-tôt.</desc>
-    <category lang="fr">Autre</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~ecdd9b764479b6a8.jpeg/640x360/quality/80/programmes-de-la-nuit.jpg"/>
-  </programme>
-<programme start="20261215060000 +0100" stop="20261215080500 +0100" channel="M6test">
-    <title lang="fr">Scènes de ménages</title>
-    <desc lang="fr">Libre adaptation d’Alain Kappauf de la série espagnole "Escenas de matrimonio". Elle met en scène quatre couples d’âges divers dans des scènes de la vie quotidienne. </desc>
-    <credits>
-      <director>Francis Duquet</director>
-      <director>Karim Adda</director>
-      <director>Marie-Hélène Copti</director>
-      <director>Xavier de Choudens</director>
-      <director>Varante Soudjian</director>
-      <actor>Gérard Hernandez</actor>
-      <actor>Valérie Karsenti</actor>
-      <actor>Marion Game</actor>
-      <actor>Frédéric Bouraly</actor>
-      <actor>Audrey Lamy</actor>
-    </credits>
-    <date>0</date>
-    <category lang="fr">Série TV</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~eb1213a618c9f152.jpeg/640x360/quality/80/scenes-de-menages.jpg"/>
-    <country lang="fr">France</country>
-    <subtitles type="teletext"/>
-    <star-rating>
-      <value>3/5</value>
-    </star-rating>
-    <review type="text">Une série de sketches courts, avec un humour bien pensé qui fait souvent mouche et des personnages attachants. En revanche, le concept s’essouffle un peu au fur et à mesure des épisodes, et certaines situations reposent parfois sur des éléments un peu clichés.</review>
-  </programme>
-<programme start="20261215080500 +0100" stop="20261215094500 +0100" channel="M6test">
-    <title lang="fr">My boutique Téléshop'</title>
-    <category lang="fr">Culture Infos</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~6a8555d45a710b22.jpeg/640x360/quality/80/my-boutique-teleshop.jpg"/>
-    <subtitles type="teletext"/>
-  </programme>
-<programme start="20261215094500 +0100" stop="20261215113000 +0100" channel="M6test">
-    <title lang="fr">Ça peut vous arriver</title>
-    <category lang="fr">Culture Infos</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~30adeb8a498110eb.jpeg/640x360/quality/80/ca-peut-vous-arriver.jpg"/>
-    <subtitles type="teletext"/>
-  </programme>
-<programme start="20261215113000 +0100" stop="20261215124000 +0100" channel="M6test">
-    <title lang="fr">Ça peut vous arriver chez vous</title>
-    <category lang="fr">Culture Infos</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~3f93fb39a724612d.jpeg/640x360/quality/80/ca-peut-vous-arriver-chez-vous.jpg"/>
-    <subtitles type="teletext"/>
-  </programme>
-<programme start="20261215124000 +0100" stop="20261215124500 +0100" channel="M6test">
-    <title lang="fr">Météo</title>
-    <category lang="fr">Autre</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~21c74aa6a94f43f6.jpeg/640x360/quality/80/meteo.jpg"/>
-    <subtitles type="teletext"/>
-  </programme>
-<programme start="20261215124500 +0100" stop="20261215133500 +0100" channel="M6test">
-    <title lang="fr">Le 12.45</title>
-    <category lang="fr">Autre</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~6eacaf91d9cd7a9f.jpeg/640x360/quality/80/le-12-45.jpg"/>
-    <subtitles type="teletext"/>
-  </programme>
-<programme start="20261215133500 +0100" stop="20261215134000 +0100" channel="M6test">
-    <title lang="fr">Scènes de ménages</title>
-    <desc lang="fr">Libre adaptation d’Alain Kappauf de la série espagnole "Escenas de matrimonio". Elle met en scène quatre couples d’âges divers dans des scènes de la vie quotidienne. </desc>
-    <credits>
-      <director>Francis Duquet</director>
-      <director>Karim Adda</director>
-      <director>Marie-Hélène Copti</director>
-      <director>Xavier de Choudens</director>
-      <director>Varante Soudjian</director>
-      <actor>Gérard Hernandez</actor>
-      <actor>Valérie Karsenti</actor>
-      <actor>Marion Game</actor>
-      <actor>Frédéric Bouraly</actor>
-      <actor>Audrey Lamy</actor>
-    </credits>
-    <date>0</date>
-    <category lang="fr">Série TV</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~eb1213a618c9f152.jpeg/640x360/quality/80/scenes-de-menages.jpg"/>
-    <country lang="fr">France</country>
-    <subtitles type="teletext"/>
-    <star-rating>
-      <value>3/5</value>
-    </star-rating>
-    <review type="text">Une série de sketches courts, avec un humour bien pensé qui fait souvent mouche et des personnages attachants. En revanche, le concept s’essouffle un peu au fur et à mesure des épisodes, et certaines situations reposent parfois sur des éléments un peu clichés.</review>
-  </programme>
-<programme start="20261215134000 +0100" stop="20261215145000 +0100" channel="M6test">
-    <title lang="fr">Un jour, un doc</title>
-    <category lang="fr">Culture Infos</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~ecea9746e6b21e8d.jpeg/640x360/quality/80/un-jour-un-doc.jpg"/>
-    <subtitles type="teletext"/>
-  </programme>
-<programme start="20261215145000 +0100" stop="20261215155000 +0100" channel="M6test">
-    <title lang="fr">Un jour, un doc</title>
-    <category lang="fr">Culture Infos</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~ecea9746e6b21e8d.jpeg/640x360/quality/80/un-jour-un-doc.jpg"/>
-    <subtitles type="teletext"/>
-  </programme>
-<programme start="20261215155000 +0100" stop="20261215165000 +0100" channel="M6test">
-    <title lang="fr">Un jour, un doc</title>
-    <category lang="fr">Culture Infos</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~ecea9746e6b21e8d.jpeg/640x360/quality/80/un-jour-un-doc.jpg"/>
-    <subtitles type="teletext"/>
   </programme>
 </tv>
