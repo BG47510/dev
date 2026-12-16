@@ -3,102 +3,6 @@
 <display-name>M6</display-name>
 <icon src="https://www.programme-tv.net/imgre/fit/~2~channel~46c2dbade9ac9fed.png/480x480/quality/100/m6.png"/>
 </channel>
-<programme start="20261215204000 +0100" stop="20261215211000 +0100" channel="M6test">
-    <title lang="fr">Scènes de ménages</title>
-    <desc lang="fr">Tous les couples s’activent pour préparer les fêtes de Noël. Raymond, épaulé par Stella, laisse libre cours à sa vision très personnelle des décorations de Noël. José et Liliane déplorent l’absence de leur fils, tandis qu’Alice et Sofiane mettent tout en œuvre pour gâter clients et employé. Même à Noël, Emma poursuit sa guerre contre son patron, sous le regard médusé de Fabien. Léo, lui, reçoit les étrennes alors qu’il clame haut et fort qu’il n’est pas concierge ! Quant à Philippe, il exige de Camille un cadeau coûteux avec une subtilité toute relative…</desc>
-    <category lang="fr">Série</category>
-    <icon src="https://www.programme.tv/imgre/fit/~2~program~eb1213a618c9f152.jpeg/1280x720/quality/80/scenes-de-menages.avif"/>
-    <star-rating>
-      <value>2/4</value>
-    </star-rating>
-  </programme>
-<programme start="20261215211000 +0100" stop="20261215221000 +0100" channel="M6test">
-    <title lang="fr">Le meilleur pâtissier</title>
-    <desc lang="fr">Pour cette quatrième semaine, Olivier Minne plonge les pâtissiers au coeur du pays du chocolat roi. Le classique revisité de Cyril : incroyable chocolat liégeois. Pour les pâtissiers, l'enjeu est de taille : transformer l'un des plus grands classiques belges composé d'une crème glacée au chocolat surmontée d'une montagne de chantilly en un gâteau digne de la haute pâtisserie. Contre toute attente, Norbert doit passer derrière le plan de travail pour un "Qui peut battre Norbert ?" inédit face aux pâtissiers. Au menu : une création inspirée de la tarte au riz belge, nichée dans une fine coque en chocolat rocher. L'épreuve créative de Roxane : folles créations en trompe-l'oeil. Roxane invite le youtubeur Joyca pour une partie de son jeu "Trouve le gâteau !". Aux pâtissiers de dissimuler leurs trompe-l'oeil dans le décor d'une friterie belge.</desc>
-    <category lang="fr">Autre</category>
-    <icon src="https://www.programme.tv/imgre/fit/~2~program~ffec9fb5dc2c90d9.jpeg/1280x720/quality/80/le-meilleur-patissier.avif"/>
-    <star-rating>
-      <value>2/4</value>
-    </star-rating>
-  </programme>
-<programme start="20261215221000 +0100" stop="20261215231000 +0100" channel="M6test">
-    <title lang="fr">Le meilleur pâtissier</title>
-    <desc lang="fr">Cap sur la Belgique et son chocolat ! Au programme : des classiques ultra-gourmands, des trompe-l'oeil bluffants et un invité : le youtubeur Joyca. Avec Cyril Lignac, les pâtissiers s'attaquent au chocolat liégeois, l'un des plus grands classiques belges. Pour le défi "Qui peut battre Norbert ?", Cyril et Roxanne ont concocté une recette : une création inspirée de la tarte au riz belge. Enfin, Roxane invite Joyca pour son épreuve créative : de folles créations en trompe-l'oeil. Qui parviendra à berner l'oeil du jury et de Joyca, et qui régalera le jury avec ses créations gourmandes plus vraies que nature ?</desc>
-    <category lang="fr">Autre</category>
-    <icon src="https://www.programme.tv/imgre/fit/~2~program~f7327a14dc12ae34.jpeg/1280x720/quality/80/le-meilleur-patissier.avif"/>
-    <star-rating>
-      <value>2/4</value>
-    </star-rating>
-  </programme>
-<programme start="20261215231000 +0100" stop="20261216002000 +0100" channel="M6test">
-    <title lang="fr">Le meilleur pâtissier : qui réintégrera la tente ?</title>
-    <desc lang="fr">Le pâtissier sortant du jour et le gagnant du précédent face-à-face subliment une des spécialités les plus connues de la Belgique : la gaufre. Mais attention, ils doivent réaliser une création hybride en mariant la gaufre à un grand classique de la pâtisserie. Noémie Honiat est accompagnée d'un des plus grands chefs belges, Yves Mattagne, le spécialiste de la gaufre, qui accepte de dévoiler toutes ses astuces et conseils pour travailler le chocolat. Au programme également, les coulisses de l'émission ainsi que les indiscrétions de la semaine. Qui saura saisir sa dernière chance ? Qui réintégrera la tente ?</desc>
-    <category lang="fr">Autre</category>
-    <icon src="https://www.programme.tv/imgre/fit/~2~program~260d129823c14434.jpeg/1280x720/quality/80/le-meilleur-patissier-qui-reintegrera-la-tente.avif"/>
-  </programme>
-<programme start="20261216010000 +0100" stop="20261216014000 +0100" channel="M6test">
-    <title lang="fr">Le meilleur pâtissier (best of)</title>
-    <sub-title lang="fr">La crème de la crème sous la tente du Meilleur Pâtissier !</sub-title>
-    <desc lang="fr">Avec leurs créations, élaborées à travers des thématiques aussi gourmandes que grandioses, les pâtissiers amateurs ont eu à plusieurs reprises l'occasion de séduire les palais et les yeux de Cyril Lignac et Mercotte, mais aussi des plus grands chefs pâtissiers. Sous la célèbre tente, la crème de la crème est évidemment pâtissière pour les candidats de cet épisode.</desc>
-    <category lang="fr">Jeu</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/4/4/16447442.jpg"/>
-    <episode-num system="xmltv_ns">13.3.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261216014000 +0100" stop="20261216060000 +0100" channel="M6test">
-    <title lang="fr">Programmes de la nuit</title>
-    <category lang="fr">Programme indéterminé</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/7/15176769.jpg"/>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261216060000 +0100" stop="20261216080500 +0100" channel="M6test">
-    <title lang="fr">Scènes de ménages</title>
-    <desc lang="fr">Votre couple vous désole ? Vous vous lamentez de vivre seul ? Scènes de Ménages va vous aider à relativiser !</desc>
-    <category lang="fr">Série humoristique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/1/9/15186917.jpg"/>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261216080500 +0100" stop="20261216094500 +0100" channel="M6test">
-    <title lang="fr">My boutique Téléshop'</title>
-    <desc lang="fr">Marie-Ange Nardi et Charlotte Rosier, entourées d'inventeurs, d'experts et de testeurs, dévoilent une sélection de produits astucieux, originaux et exclusifs.</desc>
-    <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/7/8/15186877.jpg"/>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261216094500 +0100" stop="20261216113000 +0100" channel="M6test">
-    <title lang="fr">Ça peut vous arriver</title>
-    <desc lang="fr">Julien Courbet va tout tenter pour résoudre vos problèmes mais aussi apporter des infos juridiques et conseils spécifiques. La parole est donnée à toutes les parties pour que toutes les situations litigieuses trouvent un dénouement positif !</desc>
-    <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/8/9/16262986.jpg"/>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261216113000 +0100" stop="20261216124000 +0100" channel="M6test">
-    <title lang="fr">Ça peut vous arriver chez vous</title>
-    <desc lang="fr">Julien Courbet, entouré d'avocats et d'experts, tente de résoudre vos problèmes mais aussi apporter des infos juridiques et conseils spécifiques. Des envoyés spéciaux sillonnent les régions, recueillent les témoignages et illustrent les cas en images.</desc>
-    <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/8/9/16262985.jpg"/>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261216124000 +0100" stop="20261216124500 +0100" channel="M6test">
-    <title lang="fr">Météo</title>
-    <category lang="fr">Météo</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/9/15186912.jpg"/>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
 <programme start="20261216124500 +0100" stop="20261216133500 +0100" channel="M6test">
     <title lang="fr">Le 12.45</title>
     <desc lang="fr">Retrouvez toute l'actualité de la mi-journée.</desc>
@@ -120,6 +24,7 @@
   </programme>
 <programme start="20261216134000 +0100" stop="20261216145000 +0100" channel="M6test">
     <title lang="fr">Un jour, un doc</title>
+    <sub-title lang="fr">Noël sur l'eau : une croisière au pays des plus beaux marchés</sub-title>
     <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc \" propose tous les après-midis une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Chaque jour, découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
     <category lang="fr">Magazine de société</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/8/8/15186885.jpg"/>
@@ -129,7 +34,7 @@
   </programme>
 <programme start="20261216145000 +0100" stop="20261216155000 +0100" channel="M6test">
     <title lang="fr">Un jour, un doc</title>
-    <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc \" propose tous les après-midis une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Chaque jour, découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
+    <desc lang="fr">Grands débats de société, nouvelles tendances, retour sur des évènements marquants et des faits divers hors normes, ou encore récits de vie des people et des têtes couronnées, \" Un jour, un doc \" propose tous les après-midis une grande variété de documentaires et de sujets qui font vibrer le cœur des Français. Chaque jour, partez à la découverte d'histoires et de personnages incroyables en France ou à l'étranger.</desc>
     <category lang="fr">Magazine de société</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/8/8/15186885.jpg"/>
     <rating system="CSA">
@@ -138,7 +43,7 @@
   </programme>
 <programme start="20261216155000 +0100" stop="20261216162000 +0100" channel="M6test">
     <title lang="fr">Un jour, un doc</title>
-    <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc \" propose tous les après-midis une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Chaque jour, découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
+    <desc lang="fr">Grands débats de société, nouvelles tendances, retour sur des évènements marquants et des faits divers hors normes, ou encore récits de vie des people et des têtes couronnées, \" Un jour, un doc \" propose tous les après-midis une grande variété de documentaires et de sujets qui font vibrer le cœur des Français. Chaque jour, partez à la découverte d'histoires et de personnages incroyables en France ou à l'étranger.</desc>
     <category lang="fr">Magazine de société</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/8/8/15186885.jpg"/>
     <rating system="CSA">
@@ -147,7 +52,7 @@
   </programme>
 <programme start="20261216162000 +0100" stop="20261216165000 +0100" channel="M6test">
     <title lang="fr">Un jour, un doc</title>
-    <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc \" propose tous les après-midis une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Chaque jour, découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
+    <desc lang="fr">Grands débats de société, nouvelles tendances, retour sur des évènements marquants et des faits divers hors normes, ou encore récits de vie des people et des têtes couronnées, \" Un jour, un doc \" propose tous les après-midis une grande variété de documentaires et de sujets qui font vibrer le cœur des Français. Chaque jour, partez à la découverte d'histoires et de personnages incroyables en France ou à l'étranger.</desc>
     <category lang="fr">Magazine de société</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/8/8/15186885.jpg"/>
     <rating system="CSA">
@@ -155,10 +60,10 @@
     </rating>
   </programme>
 <programme start="20261216165000 +0100" stop="20261216190000 +0100" channel="M6test">
-    <title lang="fr">Football : Coupe intercontinentale de la FIFA | Paris-SG / TBA</title>
-    <desc lang="fr">Vivez la finale de la Coupe Intercontinentale 2026 depuis le stade Ahmad-bin-Ali d'Al-Rayyan. Le Paris Saint-Germain, champion d'Europe et tenant du titre, affrontera le vainqueur de la Challenger Cup.</desc>
+    <title lang="fr">Football : Coupe intercontinentale de la FIFA | Paris-SG / Mamelodi Sundowns</title>
+    <desc lang="fr">Direction le stade Ahmad-bin-Ali d'Al-Rayyan, au Qatar, pour suivre la finale de la Coupe Intercontinentale 2026 qui oppose la Paris Saint-Germain au Mamelodi Sundowns FC. Champions d'Europe et tenants du titre, les coéquipiers d'Ousmane Dembélé semblent armés pour conserver ce prestigieux trophée, mais ils doivent tout de même se méfier de cette surprenante équipe sud-africaine qui a atteint la finale après sa victoire aux tirs aux buts face aux Brésiliens de Palmeiras.</desc>
     <category lang="fr">Football</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/6/8/16810864.jpg"/>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/9/0/16822090.jpg"/>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -206,6 +111,120 @@
     <category lang="fr">Série humoristique</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/1/9/15186917.jpg"/>
     <episode-num system="xmltv_ns">17.0.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261216211000 +0100" stop="20261216221000 +0100" channel="M6test">
+    <title lang="fr">La France a un incroyable talent</title>
+    <sub-title lang="fr">Demi-finale</sub-title>
+    <desc lang="fr">Les candidats ont passé les auditions, franchi les quarts de finale et ne sont désormais plus qu'à un pas de leur rêve. La 21e saison de "La France a un incroyable talent" entre dans une étape décisive avec la demi-finale. Sur scène, les douze talents encore en compétition doivent donner le meilleur d'eux-mêmes.</desc>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/4/1/15916142.jpg"/>
+    <episode-num system="xmltv_ns">20.10.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261216221000 +0100" stop="20261216232500 +0100" channel="M6test">
+    <title lang="fr">La France a un incroyable talent</title>
+    <sub-title lang="fr">Demi-finale</sub-title>
+    <desc lang="fr">Pour les douze talents encore en compétition, l'heure de vérité a sonné. Hélène Ségara, Marianne James, Eric Antoine et Sugar Sammy découvrent ces nouvelles prestations. Mais la décision ne leur appartient pas entièrement : les qualifications reposent sur un vote à parts égales entre le jury et les téléspectateurs. Un équilibre qui promet une soirée pleine de suspense.</desc>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/4/1/15916142.jpg"/>
+    <episode-num system="xmltv_ns">20.10.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261216232500 +0100" stop="20261217002500 +0100" channel="M6test">
+    <title lang="fr">La France a un incroyable talent, ça continue</title>
+    <desc lang="fr">L'étape de la demi-finale vient de se terminer, avec son lot de grandes victoires et de grandes déceptions. Juju et son équipe lèvent le voile sur les coulisses de la compétition pour faire mieux comprendre son fonctionnement. Les émotions, les histoires poignantes des candidats et les moments forts de l'émission sont mis en avant de manière divertissante.</desc>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/7/16751756.jpg"/>
+    <episode-num system="xmltv_ns">20.10.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261217002500 +0100" stop="20261217010500 +0100" channel="M6test">
+    <title lang="fr">Les incroyables talents de la musique</title>
+    <desc lang="fr">Une sélection des meilleurs chanteurs et artistes vocaux passés sur la scène de "La France a un incroyable talent". Retour sur leur parcours.</desc>
+    <category lang="fr">Emission musicale</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/2/1/15916125.jpg"/>
+    <episode-num system="xmltv_ns">17.6.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261217010500 +0100" stop="20261217015000 +0100" channel="M6test">
+    <title lang="fr">Les incroyables talents sont éternels</title>
+    <desc lang="fr">Une sélection des meilleurs candidats passés sur la scène de "La France a un incroyable talent" depuis 18 saisons. Durant leur passage, ils ont su faire vibrer le jury et le public grâce à leur talent.</desc>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/1/15916139.jpg"/>
+    <episode-num system="xmltv_ns">18.6.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261217015000 +0100" stop="20261217060000 +0100" channel="M6test">
+    <title lang="fr">Programmes de la nuit</title>
+    <category lang="fr">Programme indéterminé</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/7/15176769.jpg"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261217060000 +0100" stop="20261217080500 +0100" channel="M6test">
+    <title lang="fr">Scènes de ménages</title>
+    <desc lang="fr">Votre couple vous désole ? Vous vous lamentez de vivre seul ? Scènes de Ménages va vous aider à relativiser !</desc>
+    <category lang="fr">Série humoristique</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/1/9/15186917.jpg"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261217080500 +0100" stop="20261217094500 +0100" channel="M6test">
+    <title lang="fr">My boutique Téléshop'</title>
+    <desc lang="fr">Marie-Ange Nardi et Charlotte Rosier, entourées d'inventeurs, d'experts et de testeurs, dévoilent une sélection de produits astucieux, originaux et exclusifs.</desc>
+    <category lang="fr">Magazine de services</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/7/8/15186877.jpg"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261217094500 +0100" stop="20261217113000 +0100" channel="M6test">
+    <title lang="fr">Ça peut vous arriver</title>
+    <desc lang="fr">Julien Courbet va tout tenter pour résoudre vos problèmes mais aussi apporter des infos juridiques et conseils spécifiques. La parole est donnée à toutes les parties pour que toutes les situations litigieuses trouvent un dénouement positif !</desc>
+    <category lang="fr">Magazine de services</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/8/9/16262986.jpg"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261217113000 +0100" stop="20261217124000 +0100" channel="M6test">
+    <title lang="fr">Ça peut vous arriver chez vous</title>
+    <desc lang="fr">Julien Courbet, entouré d'avocats et d'experts, tente de résoudre vos problèmes mais aussi apporter des infos juridiques et conseils spécifiques. Des envoyés spéciaux sillonnent les régions, recueillent les témoignages et illustrent les cas en images.</desc>
+    <category lang="fr">Magazine de services</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/8/9/16262985.jpg"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261217124000 +0100" stop="20261217124500 +0100" channel="M6test">
+    <title lang="fr">Météo</title>
+    <category lang="fr">Météo</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/9/15186912.jpg"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261217124500 +0100" stop="20261217133500 +0100" channel="M6test">
+    <title lang="fr">Le 12.45</title>
+    <desc lang="fr">Retrouvez toute l'actualité de la mi-journée.</desc>
+    <category lang="fr">Journal</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/3/9/15186930.jpg"/>
+    <episode-num system="xmltv_ns">0.350.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
