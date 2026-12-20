@@ -3,68 +3,45 @@
 <display-name>M6</display-name>
 <icon src="https://www.programme-tv.net/imgre/fit/~2~channel~46c2dbade9ac9fed.png/480x480/quality/100/m6.png"/>
 </channel>
-<programme start="20261219060000 +0100" stop="20261219074500 +0100" channel="M6test">
-    <title lang="fr">M6 Kid</title>
-    <desc lang="fr">Debout c'est M6 Kid ! Un réveil joyeux et 100 % animation pour tous les enfants !</desc>
-    <category lang="fr">Magazine jeunesse</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/4/4/15227444.jpg"/>
+<programme start="20261220073000 +0100" stop="20261220103000 +0100" channel="M6test">
+    <title lang="fr">My boutique Téléshop'</title>
+    <desc lang="fr">Marie-Ange Nardi et Charlotte Rosier, entourées d'inventeurs, d'experts et de testeurs, dévoilent une sélection de produits astucieux, originaux et exclusifs.</desc>
+    <category lang="fr">Magazine de services</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/6/0/15200064.jpg"/>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261219074500 +0100" stop="20261219101000 +0100" channel="M6test">
-    <title lang="fr">Absolument stars</title>
-    <sub-title lang="fr">Spéciale Michel Berger et France Gall</sub-title>
-    <desc lang="fr">A l'occasion de la tournée du spectacle "De Michel à France", "Absolument Stars" consacre une émission spéciale à Michel Berger et France Gall. Cette année marque aussi les 45 ans de l'album "Tout pour la musique", les 50 ans de leur duo "Ça balance pas mal à Paris" et les 30 ans de l'album "France".</desc>
+<programme start="20261220103000 +0100" stop="20261220110000 +0100" channel="M6test">
+    <title lang="fr">Turbo</title>
+    <desc lang="fr">Pour ce nouveau numéro, Étienne Bruet et Simon Potée-Gallini emmènent les téléspectateurs de Turbo à Dubaï. Ils y découvrent la 6ème édition des "Icons of Porsche", qui s'installe dans un nouveau lieu spectaculaire : The Square at Nad Al Sheba à Dubaï. Plus de 1 000 voitures de toutes les générations et 75 ans de sport automobile sont à l'honneur. Turbo vous fait vivre cet événement unique, sur M6.</desc>
     <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/4/15227419.jpg"/>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/3/9/15201937.jpg"/>
+    <episode-num system="xmltv_ns">0.13.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261219101000 +0100" stop="20261219102500 +0100" channel="M6test">
-    <title lang="fr">Le mag du samedi</title>
-    <desc lang="fr">Le mag du samedi invite à découvrir les coulisses d'événements spectaculaires, des success stories entrepreneuriales comme des immersions dans le quotidien de ceux qui participent activement à construire l'avenir de notre pays. C'est un magazine sur la société d'aujourd'hui, celle qui nous inspire et nous fait rêver.</desc>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/9/5/15201594.jpg"/>
-    <episode-num system="xmltv_ns">0.10.</episode-num>
+<programme start="20261220110000 +0100" stop="20261220112500 +0100" channel="M6test">
+    <title lang="fr">Turbo</title>
+    <desc lang="fr">Cette semaine, Etienne Bruet et Safet Rastoder sont partis en Chine pour vous faire découvrir l'édition 2026 du Salon automobile de Pékin. Avec 380 000 mètres carrés de surface d'exposition, 1 451 véhicules présents, et 181 premières mondiales, c'est désormais l'un des plus grand Salon automobile du monde !</desc>
+    <category lang="fr">Magazine de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/4/4/15227447.jpg"/>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261219102500 +0100" stop="20261219105500 +0100" channel="M6test">
-    <title lang="fr">Le mag du samedi</title>
-    <desc lang="fr">Le mag du samedi invite à découvrir les coulisses d'événements spectaculaires, des success stories entrepreneuriales comme des immersions dans le quotidien de ceux qui participent activement à construire l'avenir de notre pays. C'est un magazine sur la société d'aujourd'hui, celle qui nous inspire et nous fait rêver.</desc>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/0/4/15227409.jpg"/>
-    <episode-num system="xmltv_ns">1.8.</episode-num>
+<programme start="20261220112500 +0100" stop="20261220124000 +0100" channel="M6test">
+    <title lang="fr">Turbo</title>
+    <desc lang="fr">Magazine des conducteurs et de leurs automobiles, Turbo présente les nouvelles tendances sociologiques, économiques et écologiques.</desc>
+    <category lang="fr">Magazine de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/4/4/15227447.jpg"/>
+    <episode-num system="xmltv_ns">0.35.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261219105500 +0100" stop="20261219114500 +0100" channel="M6test">
-    <title lang="fr">66 minutes : grand format</title>
-    <sub-title lang="fr">Déco, cuisine : les nouvelles recettes d'un géant du bricolage</sub-title>
-    <desc lang="fr">Reportages, portraits, enquêtes, 66 Minutes : grand format explore l'actualité avec un reportage sur un fait divers, un phénomène de société ou un événement de l'actualité internationale.</desc>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/7/8/15596870.jpg"/>
-    <episode-num system="xmltv_ns">0.14.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261219114500 +0100" stop="20261219124000 +0100" channel="M6test">
-    <title lang="fr">66 minutes : grand format</title>
-    <sub-title lang="fr">Halles Paul Bocuse : les gourmets à la fête</sub-title>
-    <desc lang="fr">Reportages, portraits, enquêtes, 66 Minutes : grand format explore l'actualité avec un reportage sur un fait divers, un phénomène de société ou un événement de l'actualité internationale.</desc>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/2/4/15227422.jpg"/>
-    <episode-num system="xmltv_ns">0.15.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261219124000 +0100" stop="20261219124500 +0100" channel="M6test">
+<programme start="20261220124000 +0100" stop="20261220124500 +0100" channel="M6test">
     <title lang="fr">Météo</title>
     <category lang="fr">Météo</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/9/15186912.jpg"/>
@@ -72,19 +49,19 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261219124500 +0100" stop="20261219133000 +0100" channel="M6test">
+<programme start="20261220124500 +0100" stop="20261220133000 +0100" channel="M6test">
     <title lang="fr">Le 12.45</title>
     <desc lang="fr">Retrouvez toute l'actualité de la mi-journée.</desc>
     <category lang="fr">Journal</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/1/4/15227416.jpg"/>
-    <episode-num system="xmltv_ns">0.352.</episode-num>
+    <episode-num system="xmltv_ns">0.353.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261219133000 +0100" stop="20261219141500 +0100" channel="M6test">
+<programme start="20261220133000 +0100" stop="20261220141000 +0100" channel="M6test">
     <title lang="fr">Un jour, un doc week-end</title>
-    <sub-title lang="fr">Noël au Plaza : dans les coulisses d'une machine à rêves</sub-title>
+    <sub-title lang="fr">Noël : la bataille des décorateurs stars</sub-title>
     <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc week-end \" propose une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
     <category lang="fr">Magazine de société</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/1/4/15227410.jpg"/>
@@ -92,76 +69,68 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261219141500 +0100" stop="20261219145000 +0100" channel="M6test">
-    <title lang="fr">Made in France : ils inventent l'industrie de demain</title>
-    <desc lang="fr">A La Rochelle, Clément travaille sur Colossus, un robot pompier de 700 kilos. Près de Valence, Eva veut créer une biosolution à base de peaux d'oignons afin de trouver une alternative aux pesticides. A Chambéry, Clément travaille sur une boîte de transport conçue pour maintenir un greffon cardiaque dans des conditions optimales. A Orléans, Léna veut concevoir un emballage pharmaceutique recyclable.</desc>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/4/1/16427144.jpg"/>
-    <episode-num system="xmltv_ns">1.0.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261219145000 +0100" stop="20261219152500 +0100" channel="M6test">
-    <title lang="fr">Made in France : ils inventent l'industrie de demain</title>
-    <desc lang="fr">Théo travaille sur une innovation inédite tandis que Eva reçoit les résultats tant attendus de ses analyses. A La Rochelle, Clément passe une étape cruciale. Léna, elle, réalise des tests déterminants chez Servier. Enfin, à Paris, Benjamin Saada rencontre Clément, le benjamin de la compétition, qui lui présente son support coeur.</desc>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/3/1/16477135.jpg"/>
-    <episode-num system="xmltv_ns">1.1.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261219152500 +0100" stop="20261219155500 +0100" channel="M6test">
-    <title lang="fr">Made in France : ils inventent l'industrie de demain</title>
-    <desc lang="fr">La compétition entre dans sa dernière ligne droite. Dans ce troisième épisode, chaque alternant franchit une étape décisive avant la grande finale.</desc>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/3/1/16477135.jpg"/>
-    <episode-num system="xmltv_ns">1.2.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261219155500 +0100" stop="20261219163000 +0100" channel="M6test">
-    <title lang="fr">Made in France : ils inventent l'industrie de demain</title>
-    <desc lang="fr">Après des mois de préparation, Théo, Léna, Clément, Eva et Clément, le benjamin de la compétition, se retrouvent à Paris pour défendre leur projet devant un jury d'exception.</desc>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/3/1/16477135.jpg"/>
-    <episode-num system="xmltv_ns">1.3.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261219163000 +0100" stop="20261219173000 +0100" channel="M6test">
+<programme start="20261220141000 +0100" stop="20261220151000 +0100" channel="M6test">
     <title lang="fr">Un jour, un doc week-end</title>
-    <sub-title lang="fr">Magie de Noël au palace</sub-title>
+    <sub-title lang="fr">Ducasse : l'excellence pour Noël</sub-title>
     <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc week-end \" propose une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
     <category lang="fr">Magazine de société</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/1/4/15227410.jpg"/>
-    <episode-num system="xmltv_ns">0.69.</episode-num>
+    <episode-num system="xmltv_ns">0.71.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261219173000 +0100" stop="20261219183500 +0100" channel="M6test">
-    <title lang="fr">La roue de la fortune</title>
-    <category lang="fr">Jeu</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/0/0/16751000.jpg"/>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
+<programme start="20261220151000 +0100" stop="20261220153500 +0100" channel="M6test">
+    <title lang="fr">Un jour, un doc week-end</title>
+    <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc week-end \" propose une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
+    <category lang="fr">Magazine de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/6/4/15202463.jpg"/>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261219183500 +0100" stop="20261219194000 +0100" channel="M6test">
-    <title lang="fr">Le maillon faible</title>
-    <desc lang="fr">Ils ne sont pas de la même famille… Ils ne sont pas amis… Ils ne se connaissent même pas… Et pourtant, huit candidats vont devoir jouer en équipe ! Dans chaque manche, un candidat sera éliminé par les autres joueurs car il aura été considéré comme étant \" le maillon faible \". À la fin, un seul d'entre eux pourra remporter le gain final ; les sept autres repartiront les mains vides. Suspense, culture générale et éliminations sans concession, le jeu culte est de retour !</desc>
-    <category lang="fr">Jeu</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/2/3/15187322.jpg"/>
+<programme start="20261220153500 +0100" stop="20261220161000 +0100" channel="M6test">
+    <title lang="fr">Un jour, un doc week-end</title>
+    <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc week-end \" propose une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
+    <category lang="fr">Magazine de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/6/4/15202463.jpg"/>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261219194000 +0100" stop="20261219194500 +0100" channel="M6test">
+<programme start="20261220161000 +0100" stop="20261220174000 +0100" channel="M6test">
+    <title lang="fr">Un jour, un doc week-end</title>
+    <sub-title lang="fr">Bienvenue chez les illuminés de Noël</sub-title>
+    <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc week-end \" propose une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
+    <category lang="fr">Magazine de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/1/4/15227410.jpg"/>
+    <episode-num system="xmltv_ns">0.72.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261220174000 +0100" stop="20261220184000 +0100" channel="M6test">
+    <title lang="fr">66 minutes : grand format</title>
+    <sub-title lang="fr">Lille : un Chti Grand Noël</sub-title>
+    <desc lang="fr">Reportages, portraits, enquêtes, 66 Minutes : grand format explore l'actualité avec un reportage sur un fait divers, un phénomène de société ou un événement de l'actualité internationale.</desc>
+    <category lang="fr">Magazine d'information</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/4/0/15718047.jpg"/>
+    <episode-num system="xmltv_ns">0.40.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261220184000 +0100" stop="20261220194000 +0100" channel="M6test">
+    <title lang="fr">66 minutes : grand format</title>
+    <desc lang="fr">Reportages, portraits, enquêtes, 66 Minutes : grand format explore l'actualité avec un reportage sur un fait divers, un phénomène de société ou un événement de l'actualité internationale.</desc>
+    <category lang="fr">Magazine d'information</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/2/4/15227422.jpg"/>
+    <episode-num system="xmltv_ns">0.41.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261220194000 +0100" stop="20261220194500 +0100" channel="M6test">
     <title lang="fr">Météo</title>
     <category lang="fr">Météo</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/3/3/15943336.jpg"/>
@@ -169,17 +138,28 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261219194500 +0100" stop="20261219203500 +0100" channel="M6test">
+<programme start="20261220194500 +0100" stop="20261220201000 +0100" channel="M6test">
     <title lang="fr">Le 19.45</title>
     <desc lang="fr">Le journal de M6.</desc>
     <category lang="fr">Journal</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/4/15227450.jpg"/>
-    <episode-num system="xmltv_ns">0.352.</episode-num>
+    <episode-num system="xmltv_ns">0.353.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261219203500 +0100" stop="20261219211000 +0100" channel="M6test">
+<programme start="20261220201000 +0100" stop="20261220203500 +0100" channel="M6test">
+    <title lang="fr">Le 2010, Anne-Sophie Lapix</title>
+    <sub-title lang="fr">Père Clément Barré</sub-title>
+    <desc lang="fr">Anne-Sophie Lapix propose une interview exclusive d'une dizaine de minutes avec une personnalité marquante de la semaine. Qu'il s'agisse d'une figure connue ou d'un visage anonyme, les invités viennent de tous horizons : société, culture, sport, politique, international, etc.</desc>
+    <category lang="fr">Interview</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/3/2/15856232.jpg"/>
+    <episode-num system="xmltv_ns">0.15.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261220203500 +0100" stop="20261220211000 +0100" channel="M6test">
     <title lang="fr">Scènes de ménages</title>
     <desc lang="fr">Votre couple vous désole ? Vous vous lamentez de vivre seul ? Scènes de Ménages va vous aider à relativiser !</desc>
     <category lang="fr">Série humoristique</category>
@@ -188,73 +168,51 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261219211000 +0100" stop="20261219215500 +0100" channel="M6test">
-    <title lang="fr">NCIS</title>
-    <sub-title lang="fr">Le voleur de temps</sub-title>
-    <desc lang="fr">L'équipe enquête sur un homme abattu par les services secrets près du domicile du vice-président, aidée par une intelligence artificielle en phase de test.</desc>
-    <category lang="fr">Série</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/2/16632274.jpg"/>
-    <episode-num system="xmltv_ns">22.7.</episode-num>
+<programme start="20261220211000 +0100" stop="20261220231500 +0100" channel="M6test">
+    <title lang="fr">Zone interdite</title>
+    <sub-title lang="fr">Disney, Harry Potter, Jurassic Park : la vie rêvée des Français d'Orlando</sub-title>
+    <desc lang="fr">Plus de 5000 Français ont fait le choix d'aller vivre à Orlando en Floride. Dans cette ville ensoleillée, une des capitales mondiales du divertissement, les conditions de vie ressemblent au rêve américain pour ces expatriés. Ici, le dynamisme économique est au plus haut, porté par l'industrie des loisirs.</desc>
+    <category lang="fr">Magazine de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/9/8/16839895.jpg"/>
+    <episode-num system="xmltv_ns">0.9.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261219215500 +0100" stop="20261219225000 +0100" channel="M6test">
-    <title lang="fr">NCIS</title>
-    <sub-title lang="fr">Lily</sub-title>
-    <desc lang="fr">Alors que Parker progresse dans son enquête sur le décès suspect de sa mère, Knight, elle, traque une ex-agent du NCIS recherchée par la justice.</desc>
-    <category lang="fr">Série</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/2/16632274.jpg"/>
-    <episode-num system="xmltv_ns">22.8.</episode-num>
+<programme start="20261220231500 +0100" stop="20261221002000 +0100" channel="M6test">
+    <title lang="fr">Enquête exclusive</title>
+    <sub-title lang="fr">Un Noël de folie à New York</sub-title>
+    <desc lang="fr">Pendant la période des fêtes de fin d'année, New York, la capitale touristique mondiale, se transforme en une ville où l'atmosphère de magie est présente à chaque instant et à chaque coin de rue. Du grand sapin au Rockefeller Center, en passant par les lumières de Times Square, les animations sont permanentes.</desc>
+    <category lang="fr">Magazine d'information</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/16838050.jpg"/>
+    <episode-num system="xmltv_ns">0.14.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261219225000 +0100" stop="20261219233500 +0100" channel="M6test">
-    <title lang="fr">NCIS : Los Angeles</title>
-    <sub-title lang="fr">Réponses</sub-title>
-    <desc lang="fr">L'équipe enquête sur le vol d'un virus informatique. Callen et Sam envisagent leur avenir au sein de l'agence, Eric et Nell analysent l'impact de leur mission.</desc>
-    <category lang="fr">Série</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/4/5/15187542.jpg"/>
-    <episode-num system="xmltv_ns">10.10.</episode-num>
+<programme start="20261221002000 +0100" stop="20261221013500 +0100" channel="M6test">
+    <title lang="fr">Enquête exclusive</title>
+    <sub-title lang="fr">Trains mythiques, paysages de légende : les nouveaux aventuriers du rail aux Etats-Unis</sub-title>
+    <desc lang="fr">Longtemps délaissé, le train prend sa revanche aux Etats-Unis. Moins cher, plus écologique : les Américains et les touristes étrangers redécouvrent des lignes mythiques qui ont façonné le pays, comme le California Zephyr, qui rallie Chicago à San Francisco, ou le Durango-Silverton dans le Colorado.</desc>
+    <category lang="fr">Magazine d'information</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/6/4/15227464.jpg"/>
+    <episode-num system="xmltv_ns">0.25.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261219233500 +0100" stop="20261220002500 +0100" channel="M6test">
-    <title lang="fr">NCIS : Los Angeles</title>
-    <sub-title lang="fr">Terrain balisé</sub-title>
-    <desc lang="fr">L'officier de la CIA Veronica Stephens demande à l'équipe du NCIS de l'aider à résoudre le mystère qui entoure la disparition d'un ingénieur agronome.</desc>
-    <category lang="fr">Série</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/6/9/16257960.jpg"/>
-    <episode-num system="xmltv_ns">10.11.</episode-num>
+<programme start="20261221013500 +0100" stop="20261221024500 +0100" channel="M6test">
+    <title lang="fr">Enquête exclusive</title>
+    <sub-title lang="fr">Arabes-Américains : la revanche d'une communauté sous pression</sub-title>
+    <desc lang="fr">Les Arabes-Américains forment une communauté aux origines multiples, enracinée depuis plusieurs générations aux Etats-Unis. Beaucoup ont réussi, certains de façon spectaculaire. Pourtant, depuis les attentats du 11 septembre 2001, les soupçons, les discriminations et les provocations continuent de marquer le quotidien d'une partie d'entre eux.</desc>
+    <category lang="fr">Magazine d'information</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/6/4/15227464.jpg"/>
+    <episode-num system="xmltv_ns">0.11.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261220002500 +0100" stop="20261220011500 +0100" channel="M6test">
-    <title lang="fr">NCIS : Los Angeles</title>
-    <sub-title lang="fr">Du beau monde</sub-title>
-    <desc lang="fr">Après une hausse des décès causés par un opioïde du marché noir, l'équipe NCIS trouve un lien entre la drogue et un financement d'activités terroristes.</desc>
-    <category lang="fr">Série</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/6/9/16257960.jpg"/>
-    <episode-num system="xmltv_ns">10.12.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261220011500 +0100" stop="20261220020500 +0100" channel="M6test">
-    <title lang="fr">NCIS : Los Angeles</title>
-    <sub-title lang="fr">Le projet Dragonfly</sub-title>
-    <desc lang="fr">Le NCIS enquête sur le meurtre d'un ingénieur de guerre de la Marine, commis au cours d'une soirée de slam de poésie. Callen, lui, tente de retrouver Anna.</desc>
-    <category lang="fr">Série</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/5/5/15187559.jpg"/>
-    <episode-num system="xmltv_ns">10.13.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261220020500 +0100" stop="20261220060000 +0100" channel="M6test">
+<programme start="20261221024500 +0100" stop="20261221060000 +0100" channel="M6test">
     <title lang="fr">Programmes de la nuit</title>
     <category lang="fr">Programme indéterminé</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/7/15176769.jpg"/>
@@ -262,20 +220,11 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261220060000 +0100" stop="20261220070000 +0100" channel="M6test">
-    <title lang="fr">M6 Kid</title>
-    <desc lang="fr">Debout c'est M6 Kid ! Un réveil joyeux et 100 % animation pour tous les enfants !</desc>
-    <category lang="fr">Magazine jeunesse</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/4/4/15227444.jpg"/>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261220070000 +0100" stop="20261220073000 +0100" channel="M6test">
-    <title lang="fr">100% immo, l'hebdo</title>
-    <desc lang="fr">Une équipe de spécialistes de l'immobilier vous dit tout sur les tendances et l'actualité du secteur immobilier, à Paris et en régions. Avec des conseils, des astuces, de l'info, vous aurez enfin toutes les réponses à vos questions !</desc>
-    <category lang="fr">Magazine de découvertes</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/4/4/15227446.jpg"/>
+<programme start="20261221060000 +0100" stop="20261221080500 +0100" channel="M6test">
+    <title lang="fr">Scènes de ménages</title>
+    <desc lang="fr">Votre couple vous désole ? Vous vous lamentez de vivre seul ? Scènes de Ménages va vous aider à relativiser !</desc>
+    <category lang="fr">Série humoristique</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/1/9/15186917.jpg"/>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
