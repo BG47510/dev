@@ -3,7 +3,7 @@
 <display-name>M6</display-name>
 <icon src="https://www.programme-tv.net/imgre/fit/~2~channel~46c2dbade9ac9fed.png/480x480/quality/100/m6.png"/>
 </channel>
-<programme start="20261222080500 +0100" stop="20261222094500 +0100" channel="M6test">
+<programme start="20261223080500 +0100" stop="20261223094500 +0100" channel="M6test">
     <title lang="fr">My boutique Téléshop'</title>
     <desc lang="fr">Marie-Ange Nardi et Charlotte Rosier, entourées d'inventeurs, d'experts et de testeurs, dévoilent une sélection de produits astucieux, originaux et exclusifs.</desc>
     <category lang="fr">Magazine de services</category>
@@ -12,7 +12,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261222094500 +0100" stop="20261222113000 +0100" channel="M6test">
+<programme start="20261223094500 +0100" stop="20261223113000 +0100" channel="M6test">
     <title lang="fr">Ça peut vous arriver</title>
     <desc lang="fr">Julien Courbet va tout tenter pour résoudre vos problèmes mais aussi apporter des infos juridiques et conseils spécifiques. La parole est donnée à toutes les parties pour que toutes les situations litigieuses trouvent un dénouement positif !</desc>
     <category lang="fr">Magazine de services</category>
@@ -21,7 +21,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261222113000 +0100" stop="20261222124000 +0100" channel="M6test">
+<programme start="20261223113000 +0100" stop="20261223124000 +0100" channel="M6test">
     <title lang="fr">Ça peut vous arriver chez vous</title>
     <desc lang="fr">Julien Courbet, entouré d'avocats et d'experts, tente de résoudre vos problèmes mais aussi apporter des infos juridiques et conseils spécifiques. Des envoyés spéciaux sillonnent les régions, recueillent les témoignages et illustrent les cas en images.</desc>
     <category lang="fr">Magazine de services</category>
@@ -30,7 +30,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261222124000 +0100" stop="20261222124500 +0100" channel="M6test">
+<programme start="20261223124000 +0100" stop="20261223124500 +0100" channel="M6test">
     <title lang="fr">Météo</title>
     <category lang="fr">Météo</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/9/15186912.jpg"/>
@@ -38,17 +38,17 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261222124500 +0100" stop="20261222133500 +0100" channel="M6test">
+<programme start="20261223124500 +0100" stop="20261223133500 +0100" channel="M6test">
     <title lang="fr">Le 12.45</title>
     <desc lang="fr">Retrouvez toute l'actualité de la mi-journée.</desc>
     <category lang="fr">Journal</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/1/9/15525914.jpg"/>
-    <episode-num system="xmltv_ns">0.355.</episode-num>
+    <episode-num system="xmltv_ns">0.356.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261222133500 +0100" stop="20261222134000 +0100" channel="M6test">
+<programme start="20261223133500 +0100" stop="20261223134000 +0100" channel="M6test">
     <title lang="fr">Scènes de ménages</title>
     <desc lang="fr">Votre couple vous désole ? Vous vous lamentez de vivre seul ? Scènes de Ménages va vous aider à relativiser !</desc>
     <category lang="fr">Série humoristique</category>
@@ -57,7 +57,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261222134000 +0100" stop="20261222145000 +0100" channel="M6test">
+<programme start="20261223134000 +0100" stop="20261223145000 +0100" channel="M6test">
     <title lang="fr">Un jour, un doc</title>
     <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc \" propose tous les après-midis une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Chaque jour, découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
     <category lang="fr">Magazine de société</category>
@@ -66,7 +66,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261222145000 +0100" stop="20261222155000 +0100" channel="M6test">
+<programme start="20261223145000 +0100" stop="20261223155000 +0100" channel="M6test">
     <title lang="fr">Un jour, un doc</title>
     <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc \" propose tous les après-midis une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Chaque jour, découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
     <category lang="fr">Magazine de société</category>
@@ -75,7 +75,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261222155000 +0100" stop="20261222165000 +0100" channel="M6test">
+<programme start="20261223155000 +0100" stop="20261223165000 +0100" channel="M6test">
     <title lang="fr">Un jour, un doc</title>
     <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc \" propose tous les après-midis une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Chaque jour, découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
     <category lang="fr">Magazine de société</category>
@@ -84,7 +84,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261222165000 +0100" stop="20261222173000 +0100" channel="M6test">
+<programme start="20261223165000 +0100" stop="20261223173000 +0100" channel="M6test">
     <title lang="fr">Un jour, un doc</title>
     <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc \" propose tous les après-midis une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Chaque jour, découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
     <category lang="fr">Magazine de société</category>
@@ -93,26 +93,26 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261222173000 +0100" stop="20261222183500 +0100" channel="M6test">
+<programme start="20261223173000 +0100" stop="20261223183500 +0100" channel="M6test">
     <title lang="fr">La roue de la fortune</title>
     <category lang="fr">Jeu</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/2/4/15227420.jpg"/>
-    <episode-num system="xmltv_ns">1.90.</episode-num>
+    <episode-num system="xmltv_ns">1.91.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261222183500 +0100" stop="20261222194000 +0100" channel="M6test">
+<programme start="20261223183500 +0100" stop="20261223194000 +0100" channel="M6test">
     <title lang="fr">Tous en cuisine, menus de fêtes avec Cyril Lignac</title>
     <desc lang="fr">Cette année encore, la magie des fêtes s'invite chez vous ! Le rendez-vous culinaire incontournable des Français, \" Tous en cuisine \", fait son retour pour une saison \" Menus de fêtes \" exceptionnelle. Entre recettes généreuses, découvertes de nos terroirs et traditions festives, préparez-vous à vivre un mois de décembre inoubliable avec un trio inédit : Cyril Lignac, Jérôme Anthony et une nouvelle recrue, François-Régis Gaudry !</desc>
     <category lang="fr">Magazine de services</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/6/3/16785361.jpg"/>
-    <episode-num system="xmltv_ns">7.16.</episode-num>
+    <episode-num system="xmltv_ns">7.17.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261222194000 +0100" stop="20261222194500 +0100" channel="M6test">
+<programme start="20261223194000 +0100" stop="20261223194500 +0100" channel="M6test">
     <title lang="fr">Météo</title>
     <category lang="fr">Météo</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/2/7/16806726.jpg"/>
@@ -120,17 +120,17 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261222194500 +0100" stop="20261222204000 +0100" channel="M6test">
+<programme start="20261223194500 +0100" stop="20261223204000 +0100" channel="M6test">
     <title lang="fr">Le 19.45</title>
     <desc lang="fr">Le journal de M6.</desc>
     <category lang="fr">Journal</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/2/4/15527426.jpg"/>
-    <episode-num system="xmltv_ns">0.355.</episode-num>
+    <episode-num system="xmltv_ns">0.356.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261222204000 +0100" stop="20261222211000 +0100" channel="M6test">
+<programme start="20261223204000 +0100" stop="20261223211000 +0100" channel="M6test">
     <title lang="fr">Scènes de ménages</title>
     <desc lang="fr">Tous les couples préparent activement un Noël rempli de surprises. Raymond décore, José et Liliane regrettent leur fils, tandis qu'Emma défie son patron.</desc>
     <category lang="fr">Série humoristique</category>
@@ -140,62 +140,59 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261222211000 +0100" stop="20261222221000 +0100" channel="M6test">
-    <title lang="fr">Le meilleur pâtissier</title>
-    <sub-title lang="fr">La mousse</sub-title>
-    <desc lang="fr">Pour cette 5e semaine de concours, Cyril Lignac, Roxane et Norbert Tarayre placent la barre très haut autour d'un thème redoutable : la mousse. Trois épreuves attendent les pâtissiers, avec un invité : le chef Jeffrey Cagnes. Le classique revisité de Cyril Lignac : le bavarois. Le défi de Norbert : le gâteau-tableau. L'épreuve créative de Roxane : soirée mousse sous la tente.</desc>
-    <category lang="fr">Jeu</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/6/4/16447463.jpg"/>
-    <episode-num system="xmltv_ns">14.0.</episode-num>
+<programme start="20261223211000 +0100" stop="20261223221000 +0100" channel="M6test">
+    <title lang="fr">La France a un incroyable talent</title>
+    <sub-title lang="fr">Finale</sub-title>
+    <desc lang="fr">Après des semaines de compétition, des numéros marquants, des Golden Buzzers décisifs et une demi-finale sous tension, huit talents ont gagné leur place pour l'ultime rendez-vous de cette 21e saison. Cette fois, plus de qualification intermédiaire ni de délibération du jury : les votes des téléspectateurs compteront pour 100 % du résultat.</desc>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/3/8/15968831.jpg"/>
+    <episode-num system="xmltv_ns">20.0.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261222221000 +0100" stop="20261222231000 +0100" channel="M6test">
-    <title lang="fr">Le meilleur pâtissier</title>
-    <sub-title lang="fr">La mousse</sub-title>
-    <desc lang="fr">Onctuosité et légèreté sont au programme, en compagnie du chef Jeffrey Cagnes. Cyril Lignac propose aux pâtissiers amateurs de moderniser le bavarois avec un maximum de brillance et de gourmandise. Norbert Tarayre transforme la tente en galerie d'art. Les pâtissiers doivent préparer un gâteau-tableau. Roxane, elle, organise une soirée mousse avec le chef pâtissier Jeffrey Cagnes.</desc>
-    <category lang="fr">Jeu</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/6/4/16447463.jpg"/>
-    <episode-num system="xmltv_ns">14.0.</episode-num>
+<programme start="20261223221000 +0100" stop="20261223232500 +0100" channel="M6test">
+    <title lang="fr">La France a un incroyable talent</title>
+    <sub-title lang="fr">Finale</sub-title>
+    <desc lang="fr">L'heure de la finale a sonné. Cette fois, le jury passe le relais et le public devient l'unique décisionnaire de la soirée. Le gagnant repartira avec 100 000 euros, qui lui permettront de concrétiser ses projets. Pour remettre le chèque, Emeline et Yoann du duo EmYo, grands vainqueurs de la 20e saison, sont sur le plateau pour passer le relais.</desc>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/3/8/15968831.jpg"/>
+    <episode-num system="xmltv_ns">20.0.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261222231000 +0100" stop="20261223001500 +0100" channel="M6test">
-    <title lang="fr">Le meilleur pâtissier : qui réintégrera la tente ?</title>
-    <sub-title lang="fr">La mousse</sub-title>
-    <desc lang="fr">Le pâtissier sortant du jour et le gagnant du précédent face-à-face se mesurent à un phénomène viral qui cumule des millions de vues sur les réseaux sociaux : le gâteau aux trois mousses. Noémie Honiat est accompagnée du chef pâtissier d'exception Sébastien Bouillet, reconnu pour sa maîtrise parfaite de l'équilibre des saveurs et des textures.</desc>
-    <category lang="fr">Jeu</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/0/6/16463604.jpg"/>
-    <episode-num system="xmltv_ns">14.4.</episode-num>
+<programme start="20261223232500 +0100" stop="20261224002500 +0100" channel="M6test">
+    <title lang="fr">La France a un incroyable talent, ça continue</title>
+    <desc lang="fr">L'aventure vient de se terminer pour les huit talents qui se sont affrontés en finale de la 21e saison de "La France a un incroyable talent". C'est le moment de féliciter le talent gagnant et de revenir sur son parcours tout au long de la compétition mais aussi d'interviewer tous ceux qui ont enchanté le public pendant ces dernières semaines.</desc>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/2/9/16059928.jpg"/>
+    <episode-num system="xmltv_ns">20.11.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261223001500 +0100" stop="20261223005500 +0100" channel="M6test">
-    <title lang="fr">Le meilleur pâtissier (best of)</title>
-    <sub-title lang="fr">Quand Le Meilleur Pâtissier voyage !</sub-title>
-    <desc lang="fr">Au fil des saisons, les pâtissiers ont exploré différents pays, du Japon à l'Italie en passant par le Portugal ou l'Espagne, en réalisant des desserts emblématiques.</desc>
-    <category lang="fr">Jeu</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/4/4/16447442.jpg"/>
-    <episode-num system="xmltv_ns">13.5.</episode-num>
+<programme start="20261224002500 +0100" stop="20261224010500 +0100" channel="M6test">
+    <title lang="fr">Les incroyables talents de la musique</title>
+    <desc lang="fr">Retour sur le parcours fabuleux des meilleurs chanteurs et artistes vocaux. Durant leur passage, ils ont su faire vibrer le jury et le public grâce à leur voix extraordinaire.</desc>
+    <category lang="fr">Emission musicale</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/2/1/15916125.jpg"/>
+    <episode-num system="xmltv_ns">17.7.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261223005500 +0100" stop="20261223014500 +0100" channel="M6test">
-    <title lang="fr">Le meilleur pâtissier (best of)</title>
-    <sub-title lang="fr">Le Meilleur Pâtissier, au plus proche de la nature !</sub-title>
-    <desc lang="fr">La thématique de la nature a été à plusieurs reprises au coeur des épreuves des différentes saisons du "Meilleur Pâtissier", comme le rappelle ce florilège. Depuis 14 saisons, des pâtissiers amateurs ont réussi à séduire les palais et les yeux de Cyril Lignac et Mercotte, mais aussi des plus grands chefs pâtissiers.</desc>
-    <category lang="fr">Jeu</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/4/4/16447442.jpg"/>
-    <episode-num system="xmltv_ns">13.4.</episode-num>
+<programme start="20261224010500 +0100" stop="20261224014500 +0100" channel="M6test">
+    <title lang="fr">Les incroyables talents sont éternels</title>
+    <desc lang="fr">Retour sur une sélection des meilleurs candidats passés sur la scène de "La France a un incroyable talent" depuis 18 saisons. Durant leur passage, ils ont su faire vibrer le jury et le public grâce à leur talent extraordinaire. C'est aussi l'occasion de redécouvrir d'anciens talents sortis depuis de l'anonymat.</desc>
+    <category lang="fr">Divertissement</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/1/15916139.jpg"/>
+    <episode-num system="xmltv_ns">18.7.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261223014500 +0100" stop="20261223060000 +0100" channel="M6test">
+<programme start="20261224014500 +0100" stop="20261224060000 +0100" channel="M6test">
     <title lang="fr">Programmes de la nuit</title>
     <category lang="fr">Programme indéterminé</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/7/15176769.jpg"/>
@@ -203,7 +200,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261223060000 +0100" stop="20261223080500 +0100" channel="M6test">
+<programme start="20261224060000 +0100" stop="20261224080500 +0100" channel="M6test">
     <title lang="fr">Scènes de ménages</title>
     <desc lang="fr">Votre couple vous désole ? Vous vous lamentez de vivre seul ? Scènes de Ménages va vous aider à relativiser !</desc>
     <category lang="fr">Série humoristique</category>
@@ -212,11 +209,11 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261223080500 +0100" stop="20261223094500 +0100" channel="M6test">
+<programme start="20261224080500 +0100" stop="20261224094500 +0100" channel="M6test">
     <title lang="fr">My boutique Téléshop'</title>
     <desc lang="fr">Marie-Ange Nardi et Charlotte Rosier, entourées d'inventeurs, d'experts et de testeurs, dévoilent une sélection de produits astucieux, originaux et exclusifs.</desc>
     <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/6/0/15200064.jpg"/>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/7/8/15186877.jpg"/>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
