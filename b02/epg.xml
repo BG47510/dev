@@ -3,16 +3,16 @@
 <display-name>M6</display-name>
 <icon src="https://www.programme-tv.net/imgre/fit/~2~channel~46c2dbade9ac9fed.png/480x480/quality/100/m6.png"/>
 </channel>
-<programme start="20261223080500 +0100" stop="20261223094500 +0100" channel="M6test">
+<programme start="20261224080500 +0100" stop="20261224094500 +0100" channel="M6test">
     <title lang="fr">My boutique Téléshop'</title>
     <desc lang="fr">Marie-Ange Nardi et Charlotte Rosier, entourées d'inventeurs, d'experts et de testeurs, dévoilent une sélection de produits astucieux, originaux et exclusifs.</desc>
     <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/6/0/15200064.jpg"/>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/7/8/15186877.jpg"/>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261223094500 +0100" stop="20261223113000 +0100" channel="M6test">
+<programme start="20261224094500 +0100" stop="20261224113000 +0100" channel="M6test">
     <title lang="fr">Ça peut vous arriver</title>
     <desc lang="fr">Julien Courbet va tout tenter pour résoudre vos problèmes mais aussi apporter des infos juridiques et conseils spécifiques. La parole est donnée à toutes les parties pour que toutes les situations litigieuses trouvent un dénouement positif !</desc>
     <category lang="fr">Magazine de services</category>
@@ -21,7 +21,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261223113000 +0100" stop="20261223124000 +0100" channel="M6test">
+<programme start="20261224113000 +0100" stop="20261224124000 +0100" channel="M6test">
     <title lang="fr">Ça peut vous arriver chez vous</title>
     <desc lang="fr">Julien Courbet, entouré d'avocats et d'experts, tente de résoudre vos problèmes mais aussi apporter des infos juridiques et conseils spécifiques. Des envoyés spéciaux sillonnent les régions, recueillent les témoignages et illustrent les cas en images.</desc>
     <category lang="fr">Magazine de services</category>
@@ -30,7 +30,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261223124000 +0100" stop="20261223124500 +0100" channel="M6test">
+<programme start="20261224124000 +0100" stop="20261224124500 +0100" channel="M6test">
     <title lang="fr">Météo</title>
     <category lang="fr">Météo</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/9/15186912.jpg"/>
@@ -38,17 +38,17 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261223124500 +0100" stop="20261223133500 +0100" channel="M6test">
+<programme start="20261224124500 +0100" stop="20261224133500 +0100" channel="M6test">
     <title lang="fr">Le 12.45</title>
     <desc lang="fr">Retrouvez toute l'actualité de la mi-journée.</desc>
     <category lang="fr">Journal</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/1/9/15525914.jpg"/>
-    <episode-num system="xmltv_ns">0.356.</episode-num>
+    <episode-num system="xmltv_ns">0.357.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261223133500 +0100" stop="20261223134000 +0100" channel="M6test">
+<programme start="20261224133500 +0100" stop="20261224134000 +0100" channel="M6test">
     <title lang="fr">Scènes de ménages</title>
     <desc lang="fr">Votre couple vous désole ? Vous vous lamentez de vivre seul ? Scènes de Ménages va vous aider à relativiser !</desc>
     <category lang="fr">Série humoristique</category>
@@ -57,7 +57,37 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261223134000 +0100" stop="20261223145000 +0100" channel="M6test">
+<programme start="20261224134000 +0100" stop="20261224145000 +0100" channel="M6test">
+    <title lang="fr">Un jour, un doc</title>
+    <sub-title lang="fr">Ils vivent le Noël de leur vie (1/2)</sub-title>
+    <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc \" propose tous les après-midis une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Chaque jour, découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
+    <category lang="fr">Magazine de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/5/15227574.jpg"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261224145000 +0100" stop="20261224155000 +0100" channel="M6test">
+    <title lang="fr">Un jour, un doc</title>
+    <sub-title lang="fr">Ils vivent le Noël de leur vie (2/2)</sub-title>
+    <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc \" propose tous les après-midis une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Chaque jour, découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
+    <category lang="fr">Magazine de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/5/15227574.jpg"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261224155000 +0100" stop="20261224165000 +0100" channel="M6test">
+    <title lang="fr">Un jour, un doc</title>
+    <sub-title lang="fr">Noël et les secrets du château enchanté</sub-title>
+    <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc \" propose tous les après-midis une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Chaque jour, découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
+    <category lang="fr">Magazine de société</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/5/15227574.jpg"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261224165000 +0100" stop="20261224173000 +0100" channel="M6test">
     <title lang="fr">Un jour, un doc</title>
     <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc \" propose tous les après-midis une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Chaque jour, découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
     <category lang="fr">Magazine de société</category>
@@ -66,53 +96,27 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261223145000 +0100" stop="20261223155000 +0100" channel="M6test">
-    <title lang="fr">Un jour, un doc</title>
-    <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc \" propose tous les après-midis une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Chaque jour, découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/8/8/15186885.jpg"/>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261223155000 +0100" stop="20261223165000 +0100" channel="M6test">
-    <title lang="fr">Un jour, un doc</title>
-    <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc \" propose tous les après-midis une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Chaque jour, découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/8/8/15186885.jpg"/>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261223165000 +0100" stop="20261223173000 +0100" channel="M6test">
-    <title lang="fr">Un jour, un doc</title>
-    <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc \" propose tous les après-midis une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Chaque jour, découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/8/8/15186885.jpg"/>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261223173000 +0100" stop="20261223183500 +0100" channel="M6test">
-    <title lang="fr">La roue de la fortune</title>
-    <category lang="fr">Jeu</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/2/4/15227420.jpg"/>
-    <episode-num system="xmltv_ns">1.91.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261223183500 +0100" stop="20261223194000 +0100" channel="M6test">
+<programme start="20261224173000 +0100" stop="20261224183500 +0100" channel="M6test">
     <title lang="fr">Tous en cuisine, menus de fêtes avec Cyril Lignac</title>
-    <desc lang="fr">Cette année encore, la magie des fêtes s'invite chez vous ! Le rendez-vous culinaire incontournable des Français, \" Tous en cuisine \", fait son retour pour une saison \" Menus de fêtes \" exceptionnelle. Entre recettes généreuses, découvertes de nos terroirs et traditions festives, préparez-vous à vivre un mois de décembre inoubliable avec un trio inédit : Cyril Lignac, Jérôme Anthony et une nouvelle recrue, François-Régis Gaudry !</desc>
+    <desc lang="fr">Cyril Lignac s'invite chez vous pour vous faire redécouvrir le plaisir de cuisiner en famille. Place à la cuisine du week-end pour prendre le temps de mijoter de bons petits plats en famille, sans stress et avec beaucoup de plaisir. Au menu : blanquette, pot-au-feu, couscous ou ratatouille. Des plats généreux qui feront le bonheur des grandes tablées et réchaufferont les cœurs. Préparez-vous à un festival de saveurs avec des recettes conviviales et réconfortantes.</desc>
     <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/6/3/16785361.jpg"/>
-    <episode-num system="xmltv_ns">7.17.</episode-num>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/6/2/16838266.jpg"/>
+    <episode-num system="xmltv_ns">5.28.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261223194000 +0100" stop="20261223194500 +0100" channel="M6test">
+<programme start="20261224183500 +0100" stop="20261224194000 +0100" channel="M6test">
+    <title lang="fr">Tous en cuisine, menus de fêtes avec Cyril Lignac</title>
+    <desc lang="fr">Cyril Lignac s'invite chez vous pour vous faire redécouvrir le plaisir de cuisiner en famille. Place à la cuisine du week-end pour prendre le temps de mijoter de bons petits plats en famille, sans stress et avec beaucoup de plaisir. Au menu : blanquette, pot-au-feu, couscous ou ratatouille. Des plats généreux qui feront le bonheur des grandes tablées et réchaufferont les cœurs. Préparez-vous à un festival de saveurs avec des recettes conviviales et réconfortantes.</desc>
+    <category lang="fr">Magazine de services</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/6/2/16838266.jpg"/>
+    <episode-num system="xmltv_ns">5.29.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261224194000 +0100" stop="20261224194500 +0100" channel="M6test">
     <title lang="fr">Météo</title>
     <category lang="fr">Météo</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/2/7/16806726.jpg"/>
@@ -120,17 +124,17 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261223194500 +0100" stop="20261223204000 +0100" channel="M6test">
+<programme start="20261224194500 +0100" stop="20261224204000 +0100" channel="M6test">
     <title lang="fr">Le 19.45</title>
     <desc lang="fr">Le journal de M6.</desc>
     <category lang="fr">Journal</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/2/4/15527426.jpg"/>
-    <episode-num system="xmltv_ns">0.356.</episode-num>
+    <episode-num system="xmltv_ns">0.357.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261223204000 +0100" stop="20261223211000 +0100" channel="M6test">
+<programme start="20261224204000 +0100" stop="20261224205000 +0100" channel="M6test">
     <title lang="fr">Scènes de ménages</title>
     <desc lang="fr">Tous les couples préparent activement un Noël rempli de surprises. Raymond décore, José et Liliane regrettent leur fils, tandis qu'Emma défie son patron.</desc>
     <category lang="fr">Série humoristique</category>
@@ -140,59 +144,43 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261223211000 +0100" stop="20261223221000 +0100" channel="M6test">
-    <title lang="fr">La France a un incroyable talent</title>
-    <sub-title lang="fr">Finale</sub-title>
-    <desc lang="fr">Après des semaines de compétition, des numéros marquants, des Golden Buzzers décisifs et une demi-finale sous tension, huit talents ont gagné leur place pour l'ultime rendez-vous de cette 21e saison. Cette fois, plus de qualification intermédiaire ni de délibération du jury : les votes des téléspectateurs compteront pour 100 % du résultat.</desc>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/3/8/15968831.jpg"/>
-    <episode-num system="xmltv_ns">20.0.</episode-num>
+<programme start="20261224205000 +0100" stop="20261224222500 +0100" channel="M6test">
+    <title lang="fr">Pierre Lapin 2 : panique en ville</title>
+    <desc lang="fr">Alors que ses bêtises aboutissent au kidnapping de ses amis, un lapin se doit de tout tenter pour les sauver avec l'aide précieuse de deux humains.</desc>
+    <category lang="fr">Film d'aventures</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/8/7/16580789.jpg"/>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261223221000 +0100" stop="20261223232500 +0100" channel="M6test">
-    <title lang="fr">La France a un incroyable talent</title>
-    <sub-title lang="fr">Finale</sub-title>
-    <desc lang="fr">L'heure de la finale a sonné. Cette fois, le jury passe le relais et le public devient l'unique décisionnaire de la soirée. Le gagnant repartira avec 100 000 euros, qui lui permettront de concrétiser ses projets. Pour remettre le chèque, Emeline et Yoann du duo EmYo, grands vainqueurs de la 20e saison, sont sur le plateau pour passer le relais.</desc>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/3/8/15968831.jpg"/>
-    <episode-num system="xmltv_ns">20.0.</episode-num>
+<programme start="20261224222500 +0100" stop="20261225001500 +0100" channel="M6test">
+    <title lang="fr">Here. Les plus belles années de notre vie</title>
+    <desc lang="fr">Au début du XXe siècle, aux Etats-Unis, une maison est bâtie sur un terrain vague. Un siècle plus tard, le lieu s'est chargé de nombreux souvenirs.</desc>
+    <category lang="fr">Drame</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/4/4/15269444.jpg"/>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261223232500 +0100" stop="20261224002500 +0100" channel="M6test">
-    <title lang="fr">La France a un incroyable talent, ça continue</title>
-    <desc lang="fr">L'aventure vient de se terminer pour les huit talents qui se sont affrontés en finale de la 21e saison de "La France a un incroyable talent". C'est le moment de féliciter le talent gagnant et de revenir sur son parcours tout au long de la compétition mais aussi d'interviewer tous ceux qui ont enchanté le public pendant ces dernières semaines.</desc>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/2/9/16059928.jpg"/>
-    <episode-num system="xmltv_ns">20.11.</episode-num>
+<programme start="20261225001500 +0100" stop="20261225011500 +0100" channel="M6test">
+    <title lang="fr">Scènes de ménages : un Noël complètement givré</title>
+    <desc lang="fr">Comme dans beaucoup de familles, Noël n'est pas forcément une fête de tout repos pour les différents couples de "Scènes de ménages".</desc>
+    <category lang="fr">Série humoristique</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/0/2/16530209.jpg"/>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261224002500 +0100" stop="20261224010500 +0100" channel="M6test">
-    <title lang="fr">Les incroyables talents de la musique</title>
-    <desc lang="fr">Retour sur le parcours fabuleux des meilleurs chanteurs et artistes vocaux. Durant leur passage, ils ont su faire vibrer le jury et le public grâce à leur voix extraordinaire.</desc>
-    <category lang="fr">Emission musicale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/2/1/15916125.jpg"/>
-    <episode-num system="xmltv_ns">17.7.</episode-num>
+<programme start="20261225011500 +0100" stop="20261225022000 +0100" channel="M6test">
+    <title lang="fr">Scènes de ménages : un Noël complètement givré</title>
+    <desc lang="fr">Entre les cadeaux pourris, la dinde trop cuite et les invités dont on se passerait bien, retour sur les meilleurs moments de Noël issus des 15 saisons.</desc>
+    <category lang="fr">Série humoristique</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/0/2/16530209.jpg"/>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261224010500 +0100" stop="20261224014500 +0100" channel="M6test">
-    <title lang="fr">Les incroyables talents sont éternels</title>
-    <desc lang="fr">Retour sur une sélection des meilleurs candidats passés sur la scène de "La France a un incroyable talent" depuis 18 saisons. Durant leur passage, ils ont su faire vibrer le jury et le public grâce à leur talent extraordinaire. C'est aussi l'occasion de redécouvrir d'anciens talents sortis depuis de l'anonymat.</desc>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/1/15916139.jpg"/>
-    <episode-num system="xmltv_ns">18.7.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261224014500 +0100" stop="20261224060000 +0100" channel="M6test">
+<programme start="20261225022000 +0100" stop="20261225060000 +0100" channel="M6test">
     <title lang="fr">Programmes de la nuit</title>
     <category lang="fr">Programme indéterminé</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/7/15176769.jpg"/>
@@ -200,20 +188,11 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261224060000 +0100" stop="20261224080500 +0100" channel="M6test">
+<programme start="20261225060000 +0100" stop="20261225100000 +0100" channel="M6test">
     <title lang="fr">Scènes de ménages</title>
     <desc lang="fr">Votre couple vous désole ? Vous vous lamentez de vivre seul ? Scènes de Ménages va vous aider à relativiser !</desc>
     <category lang="fr">Série humoristique</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/1/9/15186917.jpg"/>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261224080500 +0100" stop="20261224094500 +0100" channel="M6test">
-    <title lang="fr">My boutique Téléshop'</title>
-    <desc lang="fr">Marie-Ange Nardi et Charlotte Rosier, entourées d'inventeurs, d'experts et de testeurs, dévoilent une sélection de produits astucieux, originaux et exclusifs.</desc>
-    <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/7/8/15186877.jpg"/>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
