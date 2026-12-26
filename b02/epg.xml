@@ -3,90 +3,78 @@
 <display-name>M6</display-name>
 <icon src="https://www.programme-tv.net/imgre/fit/~2~channel~46c2dbade9ac9fed.png/480x480/quality/100/m6.png"/>
 </channel>
-<programme start="20261225060000 +0100" stop="20261225100000 +0100" channel="M6test">
-    <title lang="fr">Scènes de ménages</title>
-    <desc lang="fr">Loin d'être un long fleuve tranquille, la vie de couple est émaillée de conflits, de disputes et de réconciliations, comme en témoigne le quotidien de plusieurs d'entre eux. Parmi eux, Emma et Fabien, installés à la campagne, parents de Chloé et de jumeaux, José et Liliane, mariés depuis plus de vingt ans; et qui ont été élus, tour à tour, maire de leur commune, sans oublier Raymond, que la disparition de sa "Guéguette" n'a pas rendu moins méchant. Et les petits nouveaux, Alice et Sofiane, qui tiennent une épicerie dans une petite station de montage.</desc>
+<programme start="20261226074500 +0100" stop="20261226101000 +0100" channel="M6test">
+    <title lang="fr">Absolument stars</title>
+    <sub-title lang="fr">Spéciale Noël</sub-title>
+    <desc lang="fr">Une programmation de clips 100 % Noël. De Mariah Carey à Wham! en passant par Michael Bublé, tous les grands classiques sont au rendez-vous.</desc>
     <credits>
-      <actor>Valérie Karsenti</actor>
-      <actor>Frédéric Bouraly</actor>
-      <actor>Marion Game</actor>
-      <actor>Gérard Hernandez</actor>
-      <actor>Anne-Elisabeth Blateau</actor>
-      <actor>David Mora</actor>
-      <actor>Amélie Etasse</actor>
-      <actor>Grégoire Bonnet</actor>
-      <actor>Claire Chust</actor>
-      <actor>Vinnie Dargaud</actor>
-      <actor>Elodie Poux</actor>
-      <actor>Majid Berhila</actor>
-      <guest> KaBo</guest>
-      <guest>M6 Métropole Télévision</guest>
+      <presenter>Claire Nevers</presenter>
     </credits>
-    <category lang="fr">Comédie</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/71df556895414c359ed665a59f0256d4/version/0/width/640/height/360"/>
+    <date>2026</date>
+    <category lang="fr">Culture</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/1f1a33cca9ef400c9d9fc7501f83d560/version/0/width/640/height/360"/>
     <country lang="fr">français</country>
     <subtitles type="teletext"/>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261225100000 +0100" stop="20261225111000 +0100" channel="M6test">
-    <title lang="fr">Scènes de ménages : un Noël complètement givré</title>
-    <desc lang="fr">Comme dans beaucoup de familles, Noël n'est pas forcément de tout repos pour les différents couples de "Scènes de ménages". Ainsi, les retrouvailles de Léo et Leslie avec Marcello, le père de la jeune femme, s'avèrent rapidement mouvementées. De leur côté, Raymond et Huguette n'hésitent pas à accueillir un employé de la mairie. Pour José et Liliane, Noël a été l'occasion de faire connaissance avec Bao, la femme de leur fils Manu. Emma et Fabien, eux, se sont retrouvés en garde à vue à la suite d'une altercation sur un marché de Noël...</desc>
-    <credits>
-      <actor>Valérie Karsenti</actor>
-      <actor>Frédéric Bouraly</actor>
-      <actor>Audrey Lamy</actor>
-      <actor>Loup-Denis Elion</actor>
-      <actor>Marion Game</actor>
-      <actor>Gérard Hernandez</actor>
-      <actor>Anne-Elisabeth Blateau</actor>
-      <actor>David Mora</actor>
-      <actor>Amélie Etasse</actor>
-      <actor>Grégoire Bonnet</actor>
-      <actor>Claire Chust</actor>
-      <actor>Vinnie Dargaud</actor>
-      <guest> KaBo</guest>
-      <guest>M6 Métropole Télévision</guest>
-    </credits>
-    <date>2024</date>
-    <category lang="fr">Comédie</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/71df556895414c359ed665a59f0256d4/version/0/width/640/height/360"/>
+<programme start="20261226101000 +0100" stop="20261226102500 +0100" channel="M6test">
+    <title lang="fr">Le mag du samedi</title>
+    <desc lang="fr">Une plongée dans les coulisses d'événements spectaculaires, un retour sur des success stories entrepreneuriales ou des immersions dans le quotidien de ceux qui participent activement à construire l'avenir.</desc>
+    <date>2026</date>
+    <category lang="fr">Information</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/8da3f1d5137047dabfe894f48dd3a8d4/version/0/width/640/height/360"/>
     <country lang="fr">français</country>
     <subtitles type="teletext"/>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261225111000 +0100" stop="20261225124000 +0100" channel="M6test">
-    <title lang="fr">Scènes de ménages : un Noël complètement givré</title>
-    <desc lang="fr">Entre les cadeaux pourris, la dinde trop cuite et les invités dont on se passerait bien, retour sur les meilleurs moments de Noël issus des 15 saisons.</desc>
-    <credits>
-      <actor>Valérie Karsenti</actor>
-      <actor>Frédéric Bouraly</actor>
-      <actor>Audrey Lamy</actor>
-      <actor>Loup-Denis Elion</actor>
-      <actor>Marion Game</actor>
-      <actor>Gérard Hernandez</actor>
-      <actor>Anne-Elisabeth Blateau</actor>
-      <actor>David Mora</actor>
-      <actor>Amélie Etasse</actor>
-      <actor>Grégoire Bonnet</actor>
-      <actor>Claire Chust</actor>
-      <actor>Vinnie Dargaud</actor>
-      <guest> KaBo</guest>
-      <guest>M6 Métropole Télévision</guest>
-    </credits>
-    <date>2024</date>
-    <category lang="fr">Comédie</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/71df556895414c359ed665a59f0256d4/version/0/width/640/height/360"/>
+<programme start="20261226102500 +0100" stop="20261226105500 +0100" channel="M6test">
+    <title lang="fr">Le mag du samedi</title>
+    <desc lang="fr">Une plongée dans les coulisses d'événements spectaculaires, un retour sur des success stories entrepreneuriales ou des immersions dans le quotidien de ceux qui participent activement à construire l'avenir.</desc>
+    <date>2026</date>
+    <category lang="fr">Information</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/8da3f1d5137047dabfe894f48dd3a8d4/version/0/width/640/height/360"/>
     <country lang="fr">français</country>
     <subtitles type="teletext"/>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261225124000 +0100" stop="20261225124500 +0100" channel="M6test">
+<programme start="20261226105500 +0100" stop="20261226114500 +0100" channel="M6test">
+    <title lang="fr">66 minutes : grand format</title>
+    <sub-title lang="fr">Halles Paul Bocuse : les gourmets à la fête</sub-title>
+    <desc lang="fr">Elles ont été classées parmi les 3 meilleurs marchés au monde par un magazine spécialisé américain. Les halles Paul Bocuse sont une institution depuis plus d'un demi-siècle à Lyon (Rhône). Renommé en l'honneur du célèbre chef, ce haut l...</desc>
+    <credits>
+      <presenter>Kareen Guiock Thuram</presenter>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Information</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/4beb5c72e88541b38dc49a61152971f3/version/0/width/640/height/360"/>
+    <country lang="fr">français</country>
+    <subtitles type="teletext"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261226114500 +0100" stop="20261226124000 +0100" channel="M6test">
+    <title lang="fr">66 minutes : grand format</title>
+    <desc lang="fr">Au cœur de Paris (16ème arr), sous le décor spectaculaire du Peninsula, Noël prend des allures de conte de fées. ...</desc>
+    <credits>
+      <presenter>Kareen Guiock Thuram</presenter>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Information</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/4beb5c72e88541b38dc49a61152971f3/version/0/width/640/height/360"/>
+    <country lang="fr">français</country>
+    <subtitles type="teletext"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261226124000 +0100" stop="20261226124500 +0100" channel="M6test">
     <title lang="fr">Météo</title>
     <desc lang="fr">Un bulletin détaillé et pédagogique, qui permet de connaître l'évolution de la météo au quotidien.</desc>
     <date>2026</date>
@@ -99,11 +87,11 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261225124500 +0100" stop="20261225133500 +0100" channel="M6test">
+<programme start="20261226124500 +0100" stop="20261226133000 +0100" channel="M6test">
     <title lang="fr">Le 12.45</title>
     <desc lang="fr">En 18 minutes, vous saurez tout sur l'actualité grâce à cette émission qui conjugue force des images, pédagogie dans le traitement des informations et rythme d'un journal qui va à l'essentiel.</desc>
     <credits>
-      <presenter>N'Fanteh Minteh</presenter>
+      <presenter>Romane Binckly</presenter>
     </credits>
     <date>2026</date>
     <category lang="fr">Information</category>
@@ -115,84 +103,72 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261225133500 +0100" stop="20261225134000 +0100" channel="M6test">
-    <title lang="fr">Scènes de ménages</title>
-    <desc lang="fr">Loin d'être un long fleuve tranquille, la vie de couple est émaillée de conflits, de disputes et de réconciliations, comme en témoigne le quotidien de plusieurs d'entre eux. Parmi eux, Emma et Fabien, installés à la campagne, parents de Chloé et de jumeaux, José et Liliane, mariés depuis plus de vingt ans; et qui ont été élus, tour à tour, maire de leur commune, sans oublier Raymond, que la disparition de sa "Guéguette" n'a pas rendu moins méchant. Et les petits nouveaux, Alice et Sofiane, qui tiennent une épicerie dans une petite station de montage.</desc>
-    <credits>
-      <actor>Valérie Karsenti</actor>
-      <actor>Frédéric Bouraly</actor>
-      <actor>Marion Game</actor>
-      <actor>Gérard Hernandez</actor>
-      <actor>Anne-Elisabeth Blateau</actor>
-      <actor>David Mora</actor>
-      <actor>Amélie Etasse</actor>
-      <actor>Grégoire Bonnet</actor>
-      <actor>Claire Chust</actor>
-      <actor>Vinnie Dargaud</actor>
-      <actor>Elodie Poux</actor>
-      <actor>Majid Berhila</actor>
-      <guest> KaBo</guest>
-      <guest>M6 Métropole Télévision</guest>
-    </credits>
-    <category lang="fr">Comédie</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/71df556895414c359ed665a59f0256d4/version/0/width/640/height/360"/>
-    <country lang="fr">français</country>
-    <subtitles type="teletext"/>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261225134000 +0100" stop="20261225145000 +0100" channel="M6test">
-    <title lang="fr">Un jour, un doc</title>
-    <desc lang="fr">Grands débats de société, nouvelles tendances, retour sur des évènements marquants et des faits divers hors normes, ou encore récits de vie des people et des têtes couronnées, " Un jour, un doc " propose tous les après-midis une grande variété de documentaires et de sujets qui font vibrer le cœur des Français. Chaque jour, partez à la découverte d'histoires et de personnages incroyables en France ou à l'étranger.</desc>
+<programme start="20261226133000 +0100" stop="20261226141000 +0100" channel="M6test">
+    <title lang="fr">Un jour, un doc week-end</title>
+    <sub-title lang="fr">Londres, royaume du shopping de fin d'année</sub-title>
+    <desc lang="fr">Familles, pouvoir d'achat, évasion… " Un jour, un doc week-end " propose une grande variété de documentaires et de ...</desc>
     <date>2026</date>
     <category lang="fr">Information</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/061820c221604fb79cb12f2e1300be06/version/0/width/640/height/360"/>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/16e254355f844cfbaf9940aef6f5f9a8/version/0/width/640/height/360"/>
     <country lang="fr">français</country>
     <subtitles type="teletext"/>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261225145000 +0100" stop="20261225155000 +0100" channel="M6test">
-    <title lang="fr">Un jour, un doc</title>
-    <desc lang="fr">Grands débats de société, nouvelles tendances, retour sur des évènements marquants et des faits divers hors normes, ou encore récits de vie des people et des têtes couronnées, " Un jour, un doc " propose tous les après-midis une grande variété de documentaires et de sujets qui font vibrer le cœur des Français. Chaque jour, partez à la découverte d'histoires et de personnages incroyables en France ou à l'étranger.</desc>
+<programme start="20261226141000 +0100" stop="20261226151000 +0100" channel="M6test">
+    <title lang="fr">Un jour, un doc week-end</title>
+    <sub-title lang="fr">La Coupole : toujours aussi mythique</sub-title>
+    <desc lang="fr">Familles, pouvoir d'achat, évasion… " Un jour, un doc week-end " propose une grande variété de documentaires et de ...</desc>
     <date>2026</date>
     <category lang="fr">Information</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/061820c221604fb79cb12f2e1300be06/version/0/width/640/height/360"/>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/16e254355f844cfbaf9940aef6f5f9a8/version/0/width/640/height/360"/>
     <country lang="fr">français</country>
     <subtitles type="teletext"/>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261225155000 +0100" stop="20261225165000 +0100" channel="M6test">
-    <title lang="fr">Un jour, un doc</title>
-    <desc lang="fr">Grands débats de société, nouvelles tendances, retour sur des évènements marquants et des faits divers hors normes, ou encore récits de vie des people et des têtes couronnées, " Un jour, un doc " propose tous les après-midis une grande variété de documentaires et de sujets qui font vibrer le cœur des Français. Chaque jour, partez à la découverte d'histoires et de personnages incroyables en France ou à l'étranger.</desc>
+<programme start="20261226151000 +0100" stop="20261226161000 +0100" channel="M6test">
+    <title lang="fr">Un jour, un doc week-end</title>
+    <sub-title lang="fr">Super Loto : quand l'Amérique touche le jackpot</sub-title>
+    <desc lang="fr">Familles, pouvoir d'achat, évasion : "Un jour, un doc week-end" propose une grande variété de documentaires et de sujets au coeur des préoccupations des Français.</desc>
     <date>2026</date>
     <category lang="fr">Information</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/061820c221604fb79cb12f2e1300be06/version/0/width/640/height/360"/>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/16e254355f844cfbaf9940aef6f5f9a8/version/0/width/640/height/360"/>
     <country lang="fr">français</country>
     <subtitles type="teletext"/>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261225165000 +0100" stop="20261225173000 +0100" channel="M6test">
-    <title lang="fr">Un jour, un doc</title>
-    <desc lang="fr">Grands débats de société, nouvelles tendances, retour sur des évènements marquants et des faits divers hors normes, ou encore récits de vie des people et des têtes couronnées, " Un jour, un doc " propose tous les après-midis une grande variété de documentaires et de sujets qui font vibrer le cœur des Français. Chaque jour, partez à la découverte d'histoires et de personnages incroyables en France ou à l'étranger.</desc>
+<programme start="20261226161000 +0100" stop="20261226163000 +0100" channel="M6test">
+    <title lang="fr">Un jour, un doc week-end</title>
+    <desc lang="fr">Familles, pouvoir d'achat, évasion : "Un jour, un doc week-end" propose une grande variété de documentaires et de sujets au coeur des préoccupations des Français.</desc>
     <date>2026</date>
     <category lang="fr">Information</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/061820c221604fb79cb12f2e1300be06/version/0/width/640/height/360"/>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/16e254355f844cfbaf9940aef6f5f9a8/version/0/width/640/height/360"/>
     <country lang="fr">français</country>
     <subtitles type="teletext"/>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261225173000 +0100" stop="20261225183500 +0100" channel="M6test">
+<programme start="20261226163000 +0100" stop="20261226173000 +0100" channel="M6test">
+    <title lang="fr">Un jour, un doc week-end</title>
+    <desc lang="fr">Familles, pouvoir d'achat, évasion : "Un jour, un doc week-end" propose une grande variété de documentaires et de sujets au coeur des préoccupations des Français.</desc>
+    <date>2026</date>
+    <category lang="fr">Information</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/16e254355f844cfbaf9940aef6f5f9a8/version/0/width/640/height/360"/>
+    <country lang="fr">français</country>
+    <subtitles type="teletext"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261226173000 +0100" stop="20261226183500 +0100" channel="M6test">
     <title lang="fr">La roue de la fortune</title>
-    <desc lang="fr">Des candidats vont tenter leur chance pour dénicher les mots et expressions cachés, tout en espérant décrocher les ...</desc>
+    <desc lang="fr">"La roue de la fortune", l'un des jeux les plus célèbres de l'histoire de la télévision française, fait son grand retour dans une version modernisée et renouvelée. La règle est simple : il faut deviner des mots et des expressions cachés, tout en tournant une roue géante pour remporter des gains et des cadeaux. Trois candidats s'affrontent à travers cinq manches. A la fin de la cinquième manche, celui ayant amassé le plus d'argent accède à la finale.</desc>
     <credits>
       <presenter>Eric Antoine</presenter>
     </credits>
@@ -206,24 +182,23 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261225183500 +0100" stop="20261225194000 +0100" channel="M6test">
-    <title lang="fr">Tous en cuisine, menus de fêtes avec Cyril Lignac</title>
-    <desc lang="fr">Cyril Lignac, épaulé par Jérôme Anthony et François-Régis Gaudry, propose des recettes de fêtes généreuses et fait découvrir les terroirs et traditions festives.</desc>
+<programme start="20261226183500 +0100" stop="20261226194000 +0100" channel="M6test">
+    <title lang="fr">Le maillon faible</title>
+    <desc lang="fr">Suspense, culture générale et éliminations sans concession sont au programme de ce jeu où huit candidats qui ne se connaissent pas doivent jouer en équipe pour enchaîner un maximum de bonnes réponses. Un seul d'entre eux pourtant remportera le gain final.</desc>
     <credits>
-      <presenter>Cyril Lignac</presenter>
-      <guest>Jérôme Anthony</guest>
+      <presenter>Olivier Minne</presenter>
     </credits>
     <date>2026</date>
-    <category lang="fr">Art de vivre</category>
-    <category lang="fr">Gastronomie</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/b28e4592a8df4ad18a5d154c58310e89/version/0/width/640/height/360"/>
+    <category lang="fr">Divertissement</category>
+    <category lang="fr">Jeu</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/ce49d5d7a4194760904928854691442f/version/0/width/640/height/360"/>
     <country lang="fr">français</country>
     <subtitles type="teletext"/>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261225194000 +0100" stop="20261225194500 +0100" channel="M6test">
+<programme start="20261226194000 +0100" stop="20261226194500 +0100" channel="M6test">
     <title lang="fr">Météo</title>
     <desc lang="fr">Un bulletin détaillé et pédagogique, qui permet de connaître l'évolution de la météo au quotidien.</desc>
     <date>2026</date>
@@ -236,7 +211,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261225194500 +0100" stop="20261225204000 +0100" channel="M6test">
+<programme start="20261226194500 +0100" stop="20261226203500 +0100" channel="M6test">
     <title lang="fr">Le 19.45</title>
     <desc lang="fr">En 18 minutes, vous saurez tout sur l'actualité grâce à cette émission qui conjugue force des images, pédagogie dans le traitement des informations et rythme d'un journal qui va à l'essentiel.</desc>
     <credits>
@@ -252,15 +227,16 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261225204000 +0100" stop="20261225205500 +0100" channel="M6test">
+<programme start="20261226203500 +0100" stop="20261226211000 +0100" channel="M6test">
     <title lang="fr">Scènes de ménages</title>
-    <desc lang="fr">Tous les couples s'activent pour préparer un Noël pas comme les autres. Raymond impose sa vision des décorations, José et Liliane sont tristes de l'absence de leur fils, et Alice et Sofiane gâtent leurs clients. Emma affronte son patron, Léo refuse d'être concierge et Philippe veut un très beau cadeau.</desc>
+    <desc lang="fr">Chez José et Liliane, un heureux accident, plus destructeur que prévu, devient l'occasion rêvée de changer de cadre. Promue chez Bricoflex, Emma emmène toute sa famille à Dallas, au Texas. Fatigués de leur vie parisienne, Léo et Leslie sillonnent les routes françaises à bord d'un van, à la recherche d'un nouvel endroit où s'installer. Franck, le fils de Raymond, revient 15 ans après être parti en Australie sans donner de nouvelles. Alice et Sofiane embauchent Guilain pour les aider. Après plusieurs années de procédures, Camille et Philippe adoptent Noam, 12 ans. Bruno Solo et Issa Doumbia deviennent des personnages récurrents de cette 18e saison.</desc>
     <credits>
       <actor>Valérie Karsenti</actor>
       <actor>Frédéric Bouraly</actor>
+      <actor>Marion Game</actor>
+      <actor>Gérard Hernandez</actor>
       <actor>Anne-Elisabeth Blateau</actor>
       <actor>David Mora</actor>
-      <actor>Gérard Hernandez</actor>
       <actor>Amélie Etasse</actor>
       <actor>Grégoire Bonnet</actor>
       <actor>Claire Chust</actor>
@@ -270,7 +246,6 @@
       <guest> KaBo</guest>
       <guest>M6 Métropole Télévision</guest>
     </credits>
-    <date>2026</date>
     <category lang="fr">Comédie</category>
     <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/71df556895414c359ed665a59f0256d4/version/0/width/640/height/360"/>
     <country lang="fr">français</country>
@@ -279,75 +254,111 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261225205500 +0100" stop="20261225222500 +0100" channel="M6test">
-    <title lang="fr">Astérix : Le domaine des dieux</title>
-    <desc lang="fr">En 50 avant Jésus-Christ, les irréductibles Gaulois du village d'Astérix résistent encore et toujours à l'envahisseur romain. L'empereur César comprend qu'il ne peut rien obtenir par la force car les villageois disposent de la fameuse potion magique qui les rend invincibles. Il adopte alors une stratégie moins guerrière et espère les amadouer en douceur. Alors que les Gaulois vivent dans des huttes rustiques et peu confortables, César compte bien montrer à quel point la civilisation romaine est moderne. Il dépêche ses meilleurs architectes afin de construire à côté du village un ensemble d'immeubles luxueux baptisé le Domaine des dieux, destiné à des propriétaires romains...</desc>
+<programme start="20261226211000 +0100" stop="20261226231500 +0100" channel="M6test">
+    <title lang="fr">Dumbo</title>
+    <desc lang="fr">Au retour de la guerre, Holt Farrier, une ancienne gloire du cirque, est embauché par Max Medici, propriétaire d'un cirque au bord de la faillite. La troupe est en joie car un éléphanteau vient de naître. Max Medici constate avec horreur que l'animal, baptisé Dumbo, a des oreilles énormes. Une difformité qui, selon lui, n'est pas bonne pour les affaires. Alors qu'ils jouent ensemble avec une plume, les enfants de Holt découvrent que Dumbo peut voler. Ayant eu vent de ce prodige, l'entrepreneur V.A. Vandevere et l'acrobate aérienne Colette Marchant veulent faire une star du jeune pachyderme...</desc>
     <credits>
-      <director>Alexandre Astier</director>
-      <director>Louis Clichy</director>
-      <producer>Julien Meesters</producer>
-      <producer>Natasha Abrahams</producer>
-      <producer>Philippe Bony</producer>
-      <composer>Philippe Rombi</composer>
-      <guest>Roger Carel</guest>
-      <guest>Guillaume Briat</guest>
-      <guest>Bernard Alane</guest>
-      <guest>Lorànt Deutsch</guest>
-      <guest>Florence Foresti</guest>
-      <guest>Alain Chabat</guest>
-      <guest>Laurent Lafitte</guest>
-      <guest>Lionnel Astier</guest>
-      <guest>Alexandre Astier</guest>
-      <guest>François Morel</guest>
-      <guest>Elie Semoun</guest>
-      <guest>Serge Papagalli</guest>
-      <guest>Alexandre Astier</guest>
-      <guest>Thierry Fournier</guest>
+      <director>Tim Burton</director>
+      <actor>Eva Green</actor>
+      <actor>Colin Farrell</actor>
+      <actor>Danny DeVito</actor>
+      <actor>Michael Keaton</actor>
+      <actor>Michael Buffer</actor>
+      <actor>Nico Parker</actor>
+      <actor>Finley Hobbins</actor>
+      <actor>Joseph Gatt</actor>
+      <actor>Deobia Oparei</actor>
+      <actor>Roshan Seth</actor>
+      <actor>Sharon Rooney</actor>
+      <actor>Douglas Reith</actor>
+      <producer>Katterli Frauenfelder</producer>
+      <composer>Danny Elfman</composer>
+      <guest>Francesca Jaynes</guest>
+      <guest>Dale Mercer</guest>
+      <guest>Kristian Kristof</guest>
+      <guest>Roger Robinson</guest>
+      <guest>Ehren Kruger</guest>
     </credits>
-    <date>2014</date>
-    <category lang="fr">Animation</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/b9b0812ad8ab4c9f88cda8692272d52e/version/0/width/640/height/360"/>
-    <country lang="fr">franco-belge</country>
-    <subtitles type="teletext"/>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261225222500 +0100" stop="20261226004500 +0100" channel="M6test">
-    <title lang="fr">Le retour de Mary Poppins</title>
-    <desc lang="fr">A Londres, les temps sont durs à cause de la Grande Dépression. Michael Banks est employé dans la même banque où son père a officié naguère. Père d'Annabel, Georgie et John, il ne se remet pas de la mort de son épouse. Avec l'aide de sa soeur Jane, défenseuse passionnée des droits des ouvriers, cet homme désabusé tente d'élever ses enfants dans la maison où il a lui même grandi. Malheureusement, en raison de problèmes financiers, la demeure familiale des Banks risque d'être saisie. Par un jour de grand vent, Mary Poppins, son ancienne gouvernante aux pouvoirs magiques, réapparaît pour enfin apporter un peu de joie et d'espoir...</desc>
-    <credits>
-      <director>Rob Marshall</director>
-      <actor>Emily Blunt</actor>
-      <actor>Ben Whishaw</actor>
-      <actor>Nathanael Saleh</actor>
-      <actor>Joel Dawson</actor>
-      <actor>Meryl Streep</actor>
-      <actor>Pixie Davies</actor>
-      <actor>Lin-Manuel Miranda</actor>
-      <actor>David Warner</actor>
-      <actor>Colin Firth</actor>
-      <actor>Julie Walters</actor>
-      <actor>Emily Mortimer</actor>
-      <actor>Jeremy Swift</actor>
-      <guest>Léovanie Raud</guest>
-      <guest>Jean-Christophe Dollé</guest>
-      <guest>Noah Reynier</guest>
-      <guest>Simon Faliu</guest>
-      <guest>Isabelle Ferron</guest>
-      <guest>Lévanah Solomon</guest>
-      <guest>Pascal Nowak</guest>
-    </credits>
-    <date>2018</date>
+    <date>2019</date>
     <category lang="fr">Jeunesse</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/8da2dde786a747bc87c516a5aa035ec7/version/0/width/640/height/360"/>
-    <country lang="fr">américano-britannico-dano-australo-canado-indien</country>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/f084b0e4fd27411da212e1933c623f37/version/0/width/640/height/360"/>
+    <country lang="fr">américano-britannico-australo-canadien</country>
     <subtitles type="teletext"/>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261226004500 +0100" stop="20261226060000 +0100" channel="M6test">
+<programme start="20261226231500 +0100" stop="20261227000000 +0100" channel="M6test">
+    <title lang="fr">NCIS : Los Angeles</title>
+    <sub-title lang="fr">Veillez sur moi</sub-title>
+    <desc lang="fr">Mia Calvillo, une enquêtrice du FBI, est tuée au moment où elle tentait de géolocaliser Devin Roundtree, un agent infiltré. Les policiers du NCIS prennent la relève et tentent de prévenir leur collègue, avant que les criminels ne comprennent qu'un espion s'est immiscé au sein de leur équipe. Le temps est compté, et il faut agir vite. De son côté, Eric se voit proposer un poste au sein d'une start-up de San Francisco...</desc>
+    <credits>
+      <director>Dan Liu</director>
+      <actor>LL Cool J</actor>
+      <actor>Chris O'Donnell</actor>
+      <actor>Linda Hunt</actor>
+      <actor>Daniela Ruah</actor>
+      <actor>Medalion Rahimi</actor>
+      <actor>Bill Goldberg</actor>
+      <actor>Caleb Castille</actor>
+      <actor>Alexander Bedria</actor>
+      <actor>Elizabeth Faith Ludlow</actor>
+      <actor>Eric Christian Olsen</actor>
+      <actor>Barrett Foa</actor>
+      <actor>Renée Felice Smith</actor>
+      <producer>Chad W. Murray</producer>
+      <composer>Craig Dobbin</composer>
+      <composer>Jay Ferguson</composer>
+      <editor>Shane Brennan</editor>
+      <editor>Lee A. Carlisle</editor>
+      <guest>Kyle Harimoto</guest>
+      <guest>Shane Brennan</guest>
+    </credits>
+    <date>2020</date>
+    <category lang="fr">Policier</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/9b0d3fc72d424d43a68f67a02512cb0e/version/0/width/640/height/360"/>
+    <country lang="fr">américain</country>
+    <episode-num system="xmltv_ns">10.16.</episode-num>
+    <subtitles type="teletext"/>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10.svg/250px-Moins10.svg.png"/>
+    </rating>
+  </programme>
+<programme start="20261227000000 +0100" stop="20261227005000 +0100" channel="M6test">
+    <title lang="fr">NCIS : Los Angeles</title>
+    <sub-title lang="fr">Ovni</sub-title>
+    <desc lang="fr">Walter Anderson, un officier du département de la Défense, a disparu. Le NCIS ouvre une enquête et met tout en oeuvre pour retrouver sa trace.</desc>
+    <category lang="fr">Série</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/4/5/15187542.jpg"/>
+    <episode-num system="xmltv_ns">10.17.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261227005000 +0100" stop="20261227014000 +0100" channel="M6test">
+    <title lang="fr">NCIS : Los Angeles</title>
+    <sub-title lang="fr">La chance sourit aux audacieux</sub-title>
+    <desc lang="fr">Sam enquête sur le meurtre d'un exilé iranien qui a voulu renverser le régime actuel de son pays. En parallèle, il tente de sauver Roundtree, un nouvel agent.</desc>
+    <category lang="fr">Série</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/6/9/16257960.jpg"/>
+    <episode-num system="xmltv_ns">10.18.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261227014000 +0100" stop="20261227022000 +0100" channel="M6test">
+    <title lang="fr">NCIS : Los Angeles</title>
+    <sub-title lang="fr">Incendiaire</sub-title>
+    <desc lang="fr">L'équipe du NCIS est amenée à collaborer avec le département de la justice sur une enquête. Un incendiaire a visé le domicile d'un agent du FBI.</desc>
+    <category lang="fr">Série</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/6/9/16257960.jpg"/>
+    <episode-num system="xmltv_ns">10.19.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261227022000 +0100" stop="20261227060000 +0100" channel="M6test">
     <title lang="fr">Programmes de la nuit</title>
     <category lang="fr">Programme indéterminé</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/7/15176769.jpg"/>
@@ -355,7 +366,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261226060000 +0100" stop="20261226074500 +0100" channel="M6test">
+<programme start="20261227060000 +0100" stop="20261227070000 +0100" channel="M6test">
     <title lang="fr">M6 Kid</title>
     <desc lang="fr">Debout c'est M6 Kid ! Un réveil joyeux et 100 % animation pour tous les enfants !</desc>
     <category lang="fr">Magazine jeunesse</category>
@@ -364,12 +375,21 @@
       <value>Tout public</value>
     </rating>
   </programme>
-<programme start="20261226074500 +0100" stop="20261226101000 +0100" channel="M6test">
-    <title lang="fr">Absolument stars</title>
-    <sub-title lang="fr">Spéciale Noël</sub-title>
-    <desc lang="fr">Une programmation de clips 100 % Noël. De Mariah Carey à Wham! en passant par Michael Bublé, tous les grands classiques sont au rendez-vous.</desc>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/4/15227419.jpg"/>
+<programme start="20261227070000 +0100" stop="20261227073000 +0100" channel="M6test">
+    <title lang="fr">100% immo, l'hebdo</title>
+    <desc lang="fr">Une équipe de spécialistes de l'immobilier vous dit tout sur les tendances et l'actualité du secteur immobilier, à Paris et en régions. Avec des conseils, des astuces, de l'info, vous aurez enfin toutes les réponses à vos questions !</desc>
+    <category lang="fr">Magazine de découvertes</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/4/15227462.jpg"/>
+    <episode-num system="xmltv_ns">1.0.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20261227073000 +0100" stop="20261227103000 +0100" channel="M6test">
+    <title lang="fr">My boutique Téléshop'</title>
+    <desc lang="fr">Marie-Ange Nardi et Charlotte Rosier, entourées d'inventeurs, d'experts et de testeurs, dévoilent une sélection de produits astucieux, originaux et exclusifs.</desc>
+    <category lang="fr">Magazine de services</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/6/0/15200064.jpg"/>
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
