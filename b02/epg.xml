@@ -3,215 +3,6 @@
 <display-name>M6</display-name>
 <icon src="https://www.programme-tv.net/imgre/fit/~2~channel~46c2dbade9ac9fed.png/480x480/quality/100/m6.png"/>
 </channel>
-<programme start="20261231080500 +0100" stop="20261231094500 +0100" channel="M6test">
-    <title lang="fr">My boutique Téléshop'</title>
-    <desc lang="fr">Marie-Ange Nardi et Charlotte Rosier, entourées d'inventeurs, d'experts et de testeurs, dévoilent une sélection de produits astucieux, originaux et exclusifs.</desc>
-    <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/6/0/15200064.jpg"/>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261231094500 +0100" stop="20261231113000 +0100" channel="M6test">
-    <title lang="fr">Ça peut vous arriver</title>
-    <desc lang="fr">Julien Courbet va tout tenter pour résoudre vos problèmes mais aussi apporter des infos juridiques et conseils spécifiques. La parole est donnée à toutes les parties pour que toutes les situations litigieuses trouvent un dénouement positif !</desc>
-    <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/8/9/16262989.jpg"/>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261231113000 +0100" stop="20261231124000 +0100" channel="M6test">
-    <title lang="fr">Ça peut vous arriver chez vous</title>
-    <desc lang="fr">Julien Courbet, entouré d'avocats et d'experts, tente de résoudre vos problèmes mais aussi apporter des infos juridiques et conseils spécifiques. Des envoyés spéciaux sillonnent les régions, recueillent les témoignages et illustrent les cas en images.</desc>
-    <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/8/9/16262988.jpg"/>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261231124000 +0100" stop="20261231124500 +0100" channel="M6test">
-    <title lang="fr">Météo</title>
-    <category lang="fr">Météo</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/4/15227411.jpg"/>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261231124500 +0100" stop="20261231133500 +0100" channel="M6test">
-    <title lang="fr">Le 12.45</title>
-    <desc lang="fr">Retrouvez toute l'actualité de la mi-journée.</desc>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/1/9/15525914.jpg"/>
-    <episode-num system="xmltv_ns">0.364.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261231133500 +0100" stop="20261231134000 +0100" channel="M6test">
-    <title lang="fr">Scènes de ménages</title>
-    <desc lang="fr">Votre couple vous désole ? Vous vous lamentez de vivre seul ? Scènes de Ménages va vous aider à relativiser !</desc>
-    <category lang="fr">Série humoristique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/2/7/16806728.jpg"/>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261231134000 +0100" stop="20261231145000 +0100" channel="M6test">
-    <title lang="fr">Un jour, un doc</title>
-    <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc \" propose tous les après-midis une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Chaque jour, découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/5/15227574.jpg"/>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261231145000 +0100" stop="20261231155000 +0100" channel="M6test">
-    <title lang="fr">Un jour, un doc</title>
-    <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc \" propose tous les après-midis une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Chaque jour, découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/5/15227574.jpg"/>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261231155000 +0100" stop="20261231165000 +0100" channel="M6test">
-    <title lang="fr">Un jour, un doc</title>
-    <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc \" propose tous les après-midis une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Chaque jour, découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/5/15227574.jpg"/>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261231165000 +0100" stop="20261231173000 +0100" channel="M6test">
-    <title lang="fr">Un jour, un doc</title>
-    <desc lang="fr">Familles, pouvoir d'achat, évasion… \" Un jour, un doc \" propose tous les après-midis une grande variété de documentaires et de sujets au cœur des préoccupations des Français. Chaque jour, découvrez le quotidien de ces personnes qui nous livrent leurs histoires.</desc>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/5/15227574.jpg"/>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261231173000 +0100" stop="20261231183500 +0100" channel="M6test">
-    <title lang="fr">La roue de la fortune</title>
-    <category lang="fr">Jeu</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/2/4/15227420.jpg"/>
-    <episode-num system="xmltv_ns">1.96.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261231183500 +0100" stop="20261231194000 +0100" channel="M6test">
-    <title lang="fr">Money Drop</title>
-    <desc lang="fr">Huit questions, quatre trappes impitoyables, 100 000 euros en cash, un lingot d'or et jusqu'à 200 000 euros à gagner : à chaque étape, un binôme choisit entre deux thèmes et répartit ses liasses, sans jamais couvrir les quatre trappes à la fois. Sous la pression du chrono, ils doivent analyser, débattre et trancher : chaque liasse mal placée tombe définitivement dans la trappe.</desc>
-    <category lang="fr">Jeu</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/3/7/16806731.jpg"/>
-    <episode-num system="xmltv_ns">0.3.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261231194000 +0100" stop="20261231194500 +0100" channel="M6test">
-    <title lang="fr">Météo</title>
-    <category lang="fr">Météo</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/2/7/16806726.jpg"/>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261231194500 +0100" stop="20261231204000 +0100" channel="M6test">
-    <title lang="fr">Le 19.45</title>
-    <desc lang="fr">Le journal de M6.</desc>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/2/4/15527426.jpg"/>
-    <episode-num system="xmltv_ns">0.364.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261231204000 +0100" stop="20261231211000 +0100" channel="M6test">
-    <title lang="fr">Scènes de ménages</title>
-    <desc lang="fr">Les couples bousculent leurs vies ! José et Liliane changent de cadre, Emma part vivre à Dallas, et Léo et Leslie sillonnent la France en van. Raymond retrouve son fils Franck, Alice et Sofiane engagent Guilain, tandis que Camille et Philippe adoptent Noam. Tous voient leur quotidien bouleversé.</desc>
-    <category lang="fr">Série humoristique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/2/9/15617926.jpg"/>
-    <episode-num system="xmltv_ns">17.0.</episode-num>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261231211000 +0100" stop="20261231221500 +0100" channel="M6test">
-    <title lang="fr">La musique sur son 31 : Les Grands Prix Sacem 2026</title>
-    <desc lang="fr">Rendez-vous pour une soirée événement à l'occasion des 175 ans de la Sacem, célébrés dans le cadre prestigieux du Théâtre du Châtelet. Elodie Frégé et Olivier Minne mettent à l'honneur les artistes et les créateurs qui font la richesse et la diversité de la musique d'aujourd'hui. La soirée célèbre aussi Elton John, distingué par le Prix Spécial Sacem.</desc>
-    <category lang="fr">Emission spéciale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/6/16816652.jpg"/>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261231221500 +0100" stop="20261231230000 +0100" channel="M6test">
-    <title lang="fr">La musique sur son 31 : Les Grands Prix Sacem 2026</title>
-    <desc lang="fr">De la chanson française au rap, en passant par la pop, le rock et les musiques électroniques, sans oublier l'humour, les Grands Prix Sacem distinguent les talents qui font rayonner la musique dans toute sa diversité. Une soirée de fête pour récompenser et célébrer celles et ceux qui écrivent, composent et éditent les oeuvres qui accompagnent nos vies.</desc>
-    <category lang="fr">Emission spéciale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/6/16816652.jpg"/>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20261231230000 +0100" stop="20270101001000 +0100" channel="M6test">
-    <title lang="fr">Les 40 ans du Top 50, la soirée anniversaire</title>
-    <desc lang="fr">Le classement musical le plus célèbre de France fête ses 40 ans. Classés plusieurs semaines n°1, des tubes sont de retour pour souffler les 40 bougies de cet irremplaçable Top 50. Elodie Gossuin et Jérôme Anthony embarquent les téléspectateurs d'une chanson culte à une autre, des années 1980 à aujourd'hui.</desc>
-    <category lang="fr">Emission musicale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/6/6/16816663.jpg"/>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20270101001000 +0100" stop="20270101012000 +0100" channel="M6test">
-    <title lang="fr">Les 40 ans du Top 50, la soirée anniversaire</title>
-    <desc lang="fr">Bonne humeur et nostalgie sont convoqués pour fêter en musique les 40 ans du Top 50. Des vedettes des années 1980 à aujourd'hui viennent interpréter leurs tubes classés n°1 pendant plusieurs semaines. Comédiens, chanteurs et animateurs évoquent leurs plus beaux souvenirs et des anecdotes en lien avec le Top 50.</desc>
-    <credits>
-      <presenter>Elodie Gossuin</presenter>
-      <presenter>Jérôme Anthony</presenter>
-      <guest>Jeanne Mas</guest>
-      <guest> Mika</guest>
-      <guest>Michael Jones</guest>
-      <guest>Roch Voisine</guest>
-      <guest>Emile et Images</guest>
-      <guest>Zouk Machine</guest>
-      <guest>Jean-Pierre Mader</guest>
-      <guest>Début de Soirée</guest>
-      <guest>David &amp; Jonathan</guest>
-      <guest>Chico The &amp; Gypsies</guest>
-      <guest>la troupe de Notre-Dame de Paris</guest>
-      <guest>Marina Kaye</guest>
-      <guest>Hélène Ségara</guest>
-      <guest>Chimène Badi</guest>
-      <guest> Bibie</guest>
-      <guest>Ana Torroja</guest>
-      <guest>Ten Sharp</guest>
-      <guest> Vitaa</guest>
-    </credits>
-    <date>2024</date>
-    <category lang="fr">Musique</category>
-    <category lang="fr">Musicale</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/79260bd0bf204fbaa8da380745437423/version/0/width/640/height/360"/>
-    <country lang="fr">français</country>
-    <subtitles type="teletext"/>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-<programme start="20270101012000 +0100" stop="20270101060000 +0100" channel="M6test">
-    <title lang="fr">Programmes de la nuit</title>
-    <desc lang="fr">A suivre, des rediffusions des émissions de la chaîne, ainsi que des documentaires et autres reportages destinés à divertir les couche-tard comme les lève-tôt.</desc>
-    <category lang="fr">Programme indéterminé</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/5fd01f4d1031419ba24f4cc9afed94e3/version/0/width/640/height/360"/>
-    <country lang="fr">français</country>
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
 <programme start="20270101060000 +0100" stop="20270101124000 +0100" channel="M6test">
     <title lang="fr">Scènes de ménages</title>
     <desc lang="fr">Loin d'être un long fleuve tranquille, la vie de couple est émaillée de conflits, de disputes et de réconciliations, comme en témoigne le quotidien de plusieurs d'entre eux. Parmi eux, Emma et Fabien, installés à la campagne, parents de Chloé et de jumeaux, José et Liliane, mariés depuis plus de vingt ans; et qui ont été élus, tour à tour, maire de leur commune, sans oublier Raymond, que la disparition de sa "Guéguette" n'a pas rendu moins méchant. Et les petits nouveaux, Alice et Sofiane, qui tiennent une épicerie dans une petite station de montage.</desc>
@@ -233,6 +24,339 @@
     </credits>
     <category lang="fr">Comédie</category>
     <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/71df556895414c359ed665a59f0256d4/version/0/width/640/height/360"/>
+    <country lang="fr">français</country>
+    <subtitles type="teletext"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20270101124000 +0100" stop="20270101124500 +0100" channel="M6test">
+    <title lang="fr">Météo</title>
+    <desc lang="fr">Un bulletin détaillé et pédagogique, qui permet de connaître l'évolution de la météo au quotidien.</desc>
+    <date>2027</date>
+    <category lang="fr">Services</category>
+    <category lang="fr">Météo</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/6233952f63c6477d921a7918ad9a420c/version/0/width/640/height/360"/>
+    <country lang="fr">français</country>
+    <subtitles type="teletext"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20270101124500 +0100" stop="20270101133500 +0100" channel="M6test">
+    <title lang="fr">Le 12.45</title>
+    <desc lang="fr">En 18 minutes, vous saurez tout sur l'actualité grâce à cette émission qui conjugue force des images, pédagogie dans le traitement des informations et rythme d'un journal qui va à l'essentiel.</desc>
+    <credits>
+      <presenter>N'Fanteh Minteh</presenter>
+    </credits>
+    <date>2027</date>
+    <category lang="fr">Information</category>
+    <category lang="fr">Journal</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/cd5e89ea7229472bb8167841c1d5aa4a/version/0/width/640/height/360"/>
+    <country lang="fr">français</country>
+    <subtitles type="teletext"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20270101133500 +0100" stop="20270101134000 +0100" channel="M6test">
+    <title lang="fr">Scènes de ménages</title>
+    <desc lang="fr">Loin d'être un long fleuve tranquille, la vie de couple est émaillée de conflits, de disputes et de réconciliations, comme en témoigne le quotidien de plusieurs d'entre eux. Parmi eux, Emma et Fabien, installés à la campagne, parents de Chloé et de jumeaux, José et Liliane, mariés depuis plus de vingt ans; et qui ont été élus, tour à tour, maire de leur commune, sans oublier Raymond, que la disparition de sa "Guéguette" n'a pas rendu moins méchant. Et les petits nouveaux, Alice et Sofiane, qui tiennent une épicerie dans une petite station de montage.</desc>
+    <credits>
+      <actor>Valérie Karsenti</actor>
+      <actor>Frédéric Bouraly</actor>
+      <actor>Marion Game</actor>
+      <actor>Gérard Hernandez</actor>
+      <actor>Anne-Elisabeth Blateau</actor>
+      <actor>David Mora</actor>
+      <actor>Amélie Etasse</actor>
+      <actor>Grégoire Bonnet</actor>
+      <actor>Claire Chust</actor>
+      <actor>Vinnie Dargaud</actor>
+      <actor>Elodie Poux</actor>
+      <actor>Majid Berhila</actor>
+      <guest> KaBo</guest>
+      <guest>M6 Métropole Télévision</guest>
+    </credits>
+    <category lang="fr">Comédie</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/71df556895414c359ed665a59f0256d4/version/0/width/640/height/360"/>
+    <country lang="fr">français</country>
+    <subtitles type="teletext"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20270101134000 +0100" stop="20270101145000 +0100" channel="M6test">
+    <title lang="fr">Un jour, un doc</title>
+    <sub-title lang="fr">Écosse : le grand tourbillon des fêtes</sub-title>
+    <desc lang="fr">Grands débats de société, nouvelles tendances, retour sur des évènements marquants et des faits divers hors normes, ou encore récits de vie des people et des têtes couronnées, " Un jour, un doc " propose tous les après-midis une grande variété de documentaires et de sujets qui font vibrer le cœur des Français. Chaque jour, partez à la découverte d'histoires et de personnages incroyables en France ou à l'étranger.</desc>
+    <date>2027</date>
+    <category lang="fr">Information</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/061820c221604fb79cb12f2e1300be06/version/0/width/640/height/360"/>
+    <country lang="fr">français</country>
+    <subtitles type="teletext"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20270101145000 +0100" stop="20270101155000 +0100" channel="M6test">
+    <title lang="fr">Un jour, un doc</title>
+    <desc lang="fr">Grands débats de société, nouvelles tendances, retour sur des évènements marquants et des faits divers hors normes, ou encore récits de vie des people et des têtes couronnées, " Un jour, un doc " propose tous les après-midis une grande variété de documentaires et de sujets qui font vibrer le cœur des Français. Chaque jour, partez à la découverte d'histoires et de personnages incroyables en France ou à l'étranger.</desc>
+    <date>2027</date>
+    <category lang="fr">Information</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/061820c221604fb79cb12f2e1300be06/version/0/width/640/height/360"/>
+    <country lang="fr">français</country>
+    <subtitles type="teletext"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20270101155000 +0100" stop="20270101165000 +0100" channel="M6test">
+    <title lang="fr">Un jour, un doc</title>
+    <desc lang="fr">Grands débats de société, nouvelles tendances, retour sur des évènements marquants et des faits divers hors normes, ou encore récits de vie des people et des têtes couronnées, " Un jour, un doc " propose tous les après-midis une grande variété de documentaires et de sujets qui font vibrer le cœur des Français. Chaque jour, partez à la découverte d'histoires et de personnages incroyables en France ou à l'étranger.</desc>
+    <date>2027</date>
+    <category lang="fr">Information</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/061820c221604fb79cb12f2e1300be06/version/0/width/640/height/360"/>
+    <country lang="fr">français</country>
+    <subtitles type="teletext"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20270101165000 +0100" stop="20270101173000 +0100" channel="M6test">
+    <title lang="fr">Un jour, un doc</title>
+    <desc lang="fr">Grands débats de société, nouvelles tendances, retour sur des évènements marquants et des faits divers hors normes, ou encore récits de vie des people et des têtes couronnées, " Un jour, un doc " propose tous les après-midis une grande variété de documentaires et de sujets qui font vibrer le cœur des Français. Chaque jour, partez à la découverte d'histoires et de personnages incroyables en France ou à l'étranger.</desc>
+    <date>2027</date>
+    <category lang="fr">Information</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/061820c221604fb79cb12f2e1300be06/version/0/width/640/height/360"/>
+    <country lang="fr">français</country>
+    <subtitles type="teletext"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20270101173000 +0100" stop="20270101183500 +0100" channel="M6test">
+    <title lang="fr">La roue de la fortune</title>
+    <desc lang="fr">Des candidats vont tenter leur chance pour dénicher les mots et expressions cachés, tout en espérant décrocher les ...</desc>
+    <credits>
+      <presenter>Eric Antoine</presenter>
+    </credits>
+    <date>2027</date>
+    <category lang="fr">Divertissement</category>
+    <category lang="fr">Jeu</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/5b679200a2274a28b36bedeebb3adb85/version/0/width/640/height/360"/>
+    <country lang="fr">français</country>
+    <subtitles type="teletext"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20270101183500 +0100" stop="20270101194000 +0100" channel="M6test">
+    <title lang="fr">Money Drop</title>
+    <desc lang="fr">Huit questions, quatre trappes impitoyables, 100 000 euros en cash, un lingot d'or et jusqu'à 200 000 euros à gagner : à chaque étape, un binôme choisit entre deux thèmes et répartit ses liasses, sans jamais couvrir les quatre trappes à la fois. Sous la pression du chrono, ils doivent analyser, débattre et trancher : chaque liasse mal placée tombe définitivement dans la trappe.</desc>
+    <credits>
+      <presenter>Olivier Minne</presenter>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">Divertissement</category>
+    <category lang="fr">Jeu</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/ab0185962de244b28267ec07dd2ce4f7/version/0/width/640/height/360"/>
+    <country lang="fr">français</country>
+    <subtitles type="teletext"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20270101194000 +0100" stop="20270101194500 +0100" channel="M6test">
+    <title lang="fr">Météo</title>
+    <desc lang="fr">Un bulletin détaillé et pédagogique, qui permet de connaître l'évolution de la météo au quotidien.</desc>
+    <date>2027</date>
+    <category lang="fr">Services</category>
+    <category lang="fr">Météo</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/6233952f63c6477d921a7918ad9a420c/version/0/width/640/height/360"/>
+    <country lang="fr">français</country>
+    <subtitles type="teletext"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20270101194500 +0100" stop="20270101204000 +0100" channel="M6test">
+    <title lang="fr">Le 19.45</title>
+    <desc lang="fr">En 18 minutes, vous saurez tout sur l'actualité grâce à cette émission qui conjugue force des images, pédagogie dans le traitement des informations et rythme d'un journal qui va à l'essentiel.</desc>
+    <credits>
+      <presenter>Romane Binckly</presenter>
+    </credits>
+    <date>2027</date>
+    <category lang="fr">Information</category>
+    <category lang="fr">Journal</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/7bf6badb2dc444d09893cdb13ee49689/version/0/width/640/height/360"/>
+    <country lang="fr">français</country>
+    <subtitles type="teletext"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20270101204000 +0100" stop="20270101211000 +0100" channel="M6test">
+    <title lang="fr">Scènes de ménages</title>
+    <desc lang="fr">Les couples bousculent leurs vies ! José et Liliane changent de cadre, Emma part vivre à Dallas, et Léo et Leslie sillonnent la France en van. Raymond retrouve son fils Franck, Alice et Sofiane engagent Guilain, tandis que Camille et Philippe adoptent Noam. Tous voient leur quotidien bouleversé.</desc>
+    <credits>
+      <actor>Valérie Karsenti</actor>
+      <actor>Frédéric Bouraly</actor>
+      <actor>Anne-Elisabeth Blateau</actor>
+      <actor>David Mora</actor>
+      <actor>Gérard Hernandez</actor>
+      <actor>Amélie Etasse</actor>
+      <actor>Grégoire Bonnet</actor>
+      <actor>Claire Chust</actor>
+      <actor>Vinnie Dargaud</actor>
+      <actor>Elodie Poux</actor>
+      <actor>Majid Berhila</actor>
+      <guest> KaBo</guest>
+      <guest>M6 Métropole Télévision</guest>
+    </credits>
+    <date>2027</date>
+    <category lang="fr">Comédie</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/71df556895414c359ed665a59f0256d4/version/0/width/640/height/360"/>
+    <country lang="fr">français</country>
+    <subtitles type="teletext"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20270101211000 +0100" stop="20270101225000 +0100" channel="M6test">
+    <title lang="fr">Menteur</title>
+    <desc lang="fr">Quadragénaire quelque peu égoïste, Jérôme, vendeur de yachts à Nice et menteur compulsif, n'hésite pas à se sortir des situations qu'il considère comme indésirables en usant de mensonges grossiers. Habitués à ses frasques, ses amis ne manquent toutefois jamais de lui reprocher son manque de franchise, mal inguérissable. Un jour, Jérôme constate avec stupéfaction que ses affabulations, même les plus fantasques, semblent se réaliser dans la foulée. Un dégât des eaux, des aventures inventées, les soucis médicaux, toutes ses inventions deviennent peu à peu réalité. Incapable de stopper le cours des événements, il tente d'anticiper les conséquences en se remémorant ses mensonges...</desc>
+    <credits>
+      <director>Olivier Baroux</director>
+      <actor>Tarek Boudali</actor>
+      <actor> Artus</actor>
+      <actor>Pauline Clément</actor>
+      <actor>Catherine Hosmalin</actor>
+      <actor>Karim Belkhadra</actor>
+      <actor>Louise Coldefy</actor>
+      <actor>Bertrand Usclat</actor>
+      <actor>Philippe Vieux</actor>
+      <actor>Guy Lecluyse</actor>
+      <actor>Florence Muller</actor>
+      <actor>Oleg Kupchik</actor>
+      <actor>Caroline Fostinelli</actor>
+      <producer>Sidonie Dumas</producer>
+      <producer>Marc Vadé</producer>
+      <composer>Philippe Kelly</composer>
+      <guest>Olivier Baroux</guest>
+      <guest>Eric K. Boulianne</guest>
+      <guest>Émile Gaudreault</guest>
+      <guest>Sébastien Ravary</guest>
+    </credits>
+    <date>2022</date>
+    <category lang="fr">Comédie</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/74a587b8c847427c86c7d738e1833040/version/0/width/640/height/360"/>
+    <country lang="fr">français</country>
+    <subtitles type="teletext"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20270101225000 +0100" stop="20270101234500 +0100" channel="M6test">
+    <title lang="fr">Cauchemar en cuisine</title>
+    <sub-title lang="fr">Ouistreham</sub-title>
+    <desc lang="fr">A Ouistreham, Philippe Etchebest se porte au secours de Fanny et Dieva, un frère et une soeur qui ont repris il y a un an et demi un restaurant du port, véritable institution locale, idéalement situé mais qui a perdu à la fois sa renommée et ses clients. Philippe Etchebest va-t-il découvrir les raisons de ce naufrage ?</desc>
+    <credits>
+      <presenter>Philippe Etchebest</presenter>
+    </credits>
+    <date>2022</date>
+    <category lang="fr">Téléréalité</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/bfe84fa3535949918df309fdd6db776d/version/0/width/640/height/360"/>
+    <country lang="fr">français</country>
+    <episode-num system="xmltv_ns">11.4.</episode-num>
+    <subtitles type="teletext"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20270101234500 +0100" stop="20270102003500 +0100" channel="M6test">
+    <title lang="fr">Cauchemar en cuisine</title>
+    <sub-title lang="fr">Ouistreham</sub-title>
+    <desc lang="fr">Le chef Etchebest intervient à Ouistreham, dans le restaurant de Fanny et Dieva, un frère et une soeur qui ont repris cet établissement il y a un an et demi. Depuis leur arrivée c'est la chute : le restaurant est passé de 200 à 20 couverts ! Face à ces difficultés, l'ambiance pendant les services est tendue.</desc>
+    <credits>
+      <presenter>Philippe Etchebest</presenter>
+    </credits>
+    <date>2022</date>
+    <category lang="fr">Téléréalité</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/bfe84fa3535949918df309fdd6db776d/version/0/width/640/height/360"/>
+    <country lang="fr">français</country>
+    <episode-num system="xmltv_ns">11.4.</episode-num>
+    <subtitles type="teletext"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20270102003500 +0100" stop="20270102013500 +0100" channel="M6test">
+    <title lang="fr">Cauchemar en cuisine</title>
+    <sub-title lang="fr">Saint-Astier</sub-title>
+    <desc lang="fr">Philippe Etchebest se rend à Saint-Astier, en Nouvelle-Aquitaine, pour tenter de sauver le restaurant de Patrick. C'est Marielle, la compagne de Patrick, qui a expressément demandé de l'aide au chef. Cuisinier depuis 28 ans, Patrick a eu de nombreuses affaires. Le chef s'attendait donc à faire un repas correct. Mais parfois, les apparences sont trompeuses, et à Saint-Astier, il a vite déchanté.</desc>
+    <credits>
+      <presenter>Philippe Etchebest</presenter>
+    </credits>
+    <date>2019</date>
+    <category lang="fr">Téléréalité</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/bfe84fa3535949918df309fdd6db776d/version/0/width/640/height/360"/>
+    <country lang="fr">français</country>
+    <episode-num system="xmltv_ns">8.3.</episode-num>
+    <subtitles type="teletext"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20270102013500 +0100" stop="20270102022000 +0100" channel="M6test">
+    <title lang="fr">Cauchemar en cuisine</title>
+    <sub-title lang="fr">Saint-Astier</sub-title>
+    <desc lang="fr">Pour tenter de sauver le restaurant de Saint-Astier, le chef Etchebest doit d'abord sauver Patrick lui-même : un travail de fond nécessaire avant de tout réorganiser.</desc>
+    <credits>
+      <presenter>Philippe Etchebest</presenter>
+    </credits>
+    <date>2019</date>
+    <category lang="fr">Téléréalité</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/bfe84fa3535949918df309fdd6db776d/version/0/width/640/height/360"/>
+    <country lang="fr">français</country>
+    <episode-num system="xmltv_ns">8.3.</episode-num>
+    <subtitles type="teletext"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20270102022000 +0100" stop="20270102060000 +0100" channel="M6test">
+    <title lang="fr">Programmes de la nuit</title>
+    <desc lang="fr">A suivre, des rediffusions des émissions de la chaîne, ainsi que des documentaires et autres reportages destinés à divertir les couche-tard comme les lève-tôt.</desc>
+    <category lang="fr">Programme indéterminé</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/5fd01f4d1031419ba24f4cc9afed94e3/version/0/width/640/height/360"/>
+    <country lang="fr">français</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20270102060000 +0100" stop="20270102074500 +0100" channel="M6test">
+    <title lang="fr">M6 Kid</title>
+    <desc lang="fr">M6 Kid présente les meilleurs dessin-animés pour le plus grand bonheur de vos enfants.</desc>
+    <date>2024</date>
+    <category lang="fr">Jeunesse</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/9f4dbfa91cb64714be61714ff6122969/version/0/width/640/height/360"/>
+    <country lang="fr">français</country>
+    <subtitles type="teletext"/>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+<programme start="20270102074500 +0100" stop="20270102101000 +0100" channel="M6test">
+    <title lang="fr">Absolument stars</title>
+    <sub-title lang="fr">Spéciale Florent Pagny</sub-title>
+    <desc lang="fr">A l'occasion de la fin de son "65 Tour", l'émission met Florent Pagny à l'honneur avec un florilège de ses plus grands clips et un Top 5 de ses plus gros tubes.</desc>
+    <credits>
+      <presenter>Claire Nevers</presenter>
+    </credits>
+    <date>2027</date>
+    <category lang="fr">Culture</category>
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/1f1a33cca9ef400c9d9fc7501f83d560/version/0/width/640/height/360"/>
     <country lang="fr">français</country>
     <subtitles type="teletext"/>
     <rating system="CSA">
